@@ -491,16 +491,16 @@ enum PDFReflowEngine {
             // longer body text (or vice versa), or if current paragraph is
             // getting too long.
             if isShort && !current.isEmpty && (prevShort || current.count > 6) {
-                blocks.append(.paragraph(current.joined(separator: " ")))
+                blocks.append(.paragraph(joinWrappedLines(current)))
                 current = []
             } else if !isShort && current.count > 8 {
-                blocks.append(.paragraph(current.joined(separator: " ")))
+                blocks.append(.paragraph(joinWrappedLines(current)))
                 current = []
             }
             current.append(line)
         }
         if !current.isEmpty {
-            blocks.append(.paragraph(current.joined(separator: " ")))
+            blocks.append(.paragraph(joinWrappedLines(current)))
         }
 
         return blocks
@@ -528,6 +528,44 @@ enum PDFReflowEngine {
         return result
     }
 
+    /// Join a paragraph's visual lines into one string. Lines are normally
+    /// separated by a space, but when a line ends in a hyphen — a line-wrap
+    /// hyphenation point — the next line is joined with NO separating space, so
+    /// a wrapped compound like "high-" / "risk" reads as "high-risk" instead of
+    /// "high- risk".
+    ///
+    /// The hyphen itself is deliberately KEPT, never removed. Telling a soft
+    /// (removable) wrap hyphen — "treat-"/"ment" → "treatment" — apart from a
+    /// real compound hyphen — "two-"/"tailed" → "two-tailed" — reliably needs a
+    /// dictionary; removing it blindly would corrupt every compound
+    /// ("two-tailed" → "twotailed"). Removing only the spurious join space can
+    /// never turn a correct word into a wrong one, so this is the safe half of
+    /// de-hyphenation. Corpus (25 papers, 75 pages): 30 such wrap boundaries,
+    /// ~half compounds that this now renders correctly, ~half soft-wraps left as
+    /// a readable "treat-ment".
+    ///
+    /// Exception: a trailing prefix-hyphen before a conjunction is a suspended
+    /// compound ("age- and sex-matched"), where the space is real — so keep the
+    /// space when the next line starts with and/or/nor. (No such case occurs in
+    /// the corpus; this guards real-world PDFs against the documented
+    /// "pre- and post-operative" trap.)
+    private static func joinWrappedLines(_ lines: [String]) -> String {
+        guard let first = lines.first else { return "" }
+        let suspended: Set<String> = ["and", "or", "nor"]
+        var result = first
+        for line in lines.dropFirst() {
+            let endsInHyphen = result.last == "-" || result.last == "\u{2013}"
+            let nextWord = String(line.prefix(while: { $0 != " " })).lowercased()
+            if endsInHyphen, !suspended.contains(nextWord) {
+                result += line
+            } else {
+                result += " "
+                result += line
+            }
+        }
+        return result
+    }
+
     /// Groups consecutive lines within one reading column into paragraphs by
     /// detecting vertical gaps wider than the column's typical line spacing.
     private static func paragraphBlocks(_ lines: [(text: String, midY: CGFloat)]) -> [ReflowBlock] {
@@ -543,13 +581,13 @@ enum PDFReflowEngine {
         for i in 1..<lines.count {
             let gap = lines[i - 1].midY - lines[i].midY
             if gap > paragraphBreakThreshold, !current.isEmpty {
-                blocks.append(.paragraph(current.joined(separator: " ")))
+                blocks.append(.paragraph(joinWrappedLines(current)))
                 current = []
             }
             current.append(lines[i].text)
         }
         if !current.isEmpty {
-            blocks.append(.paragraph(current.joined(separator: " ")))
+            blocks.append(.paragraph(joinWrappedLines(current)))
         }
         return blocks
     }

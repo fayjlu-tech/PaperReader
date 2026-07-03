@@ -42,3 +42,7 @@ build/
 diag_layout/out/
 diag_layout/out_docling/
 diag_layout/out_docling_hi/
+
+# loose diagnostic binaries
+diag_*/diag
+diag_*/*.bin

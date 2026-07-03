@@ -5,3 +5,4 @@ comprehensive_p1	Comprehensive_characterization_of_cardiac_contract	1	Known-good
 optimized_p1	Optimized_Prognosis_Assessment_in_ST_Segment_Elevation	1	Known-good title page/control; should not trigger asymmetric sidebar guard
 optimized_p7	Optimized_Prognosis_Assessment_in_ST_Segment_Elevation	7	Dense reference/body page control; catches over-broad title/sidebar heuristics
 prognostic_deformation_p1	Prognostic_value_of_myocardial_deformation_imaging	1	Known-good representative title page/control from handoff
+cmr_ft_wraphyphen_p2	CMR_FT_right_atrial_strain	2	Dense two-column body page with many line-wrap hyphenations; guards joinWrappedLines (compounds like high-risk/two-tailed/Short-axis stay hyphen-joined, soft-wraps compact to treat-ment, no space glued before and/or/nor)

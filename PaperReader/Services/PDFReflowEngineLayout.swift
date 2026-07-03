@@ -130,13 +130,26 @@ extension PDFReflowEngine {
         // x-ranges. (Ported from the validated diag_assemble prototype; was missing
         // from the first production port, which is what scrambled title lines like
         // "emergin knowledg y : g e".)
+        //
+        // The x-overlap test alone is insufficient when a very narrow region (e.g. a
+        // one-column author-affiliation sidebar) sits laterally beside a wide body
+        // region: a narrow row can be trivially >50%-contained in a wide row's
+        // x-range even though the two rows belong to entirely different columns —
+        // a broad-corpus scan found this scrambling real sidebar/body text (e.g. a
+        // Lancet paper's affiliations column) whenever their midY gap dipped just
+        // under the threshold. So also require both rows to resolve (by per-char
+        // region-containment vote) to the SAME detected layout region: a true
+        // font-size split's pieces both belong to one Title/Section-header region,
+        // while a cross-column merge's pieces belong to two different regions.
         let splitRowMergeThreshold: CGFloat = 6
         var mergedRows: [Row] = []
         for row in rows {
             if let last = mergedRows.last, abs(last.midY - row.midY) < splitRowMergeThreshold {
                 let overlap = min(last.maxX, row.maxX) - max(last.minX, row.minX)
                 let narrower = min(last.maxX - last.minX, row.maxX - row.minX)
-                if narrower > 0, overlap > narrower * 0.5 {
+                if narrower > 0, overlap > narrower * 0.5,
+                   let r1 = dominantRegion(last, in: regions), let r2 = dominantRegion(row, in: regions),
+                   r1 == r2 {
                     let combinedChars = (last.chars + row.chars).sorted { $0.bounds.minX < $1.bounds.minX }
                     mergedRows[mergedRows.count - 1] = Row(
                         chars: combinedChars,
@@ -371,6 +384,19 @@ extension PDFReflowEngine {
             if nearest == nil || d < nearest!.dist { nearest = (r.index, d) }
         }
         return (nearest?.dist ?? .greatestFiniteMagnitude) < 40 ? nearest?.index : nil
+    }
+
+    /// Which region a row's characters mostly fall into (mode vote over
+    /// per-char `regionFor`), or nil if no majority resolves. Used to guard
+    /// the split-row re-merge above against fusing rows from different columns.
+    private static func dominantRegion(_ row: Row, in regions: [LMRegion]) -> Int? {
+        var counts: [Int: Int] = [:]
+        for char in row.chars {
+            if let r = regionFor(char, in: regions) {
+                counts[r, default: 0] += 1
+            }
+        }
+        return counts.max(by: { $0.value < $1.value })?.key
     }
 
     private static func splitWideRegionsAtGutter(_ regions: [LMRegion], rows: [Row]) -> [LMRegion] {

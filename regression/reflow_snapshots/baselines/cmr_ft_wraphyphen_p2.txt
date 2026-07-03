@@ -1,0 +1,25 @@
+# Reflow snapshot
+# id: cmr_ft_wraphyphen_p2
+# pdf: CMR_FT_right_atrial_strain_is_a_novel_predictive_indicator_in_left_ventricular_noncompaction_patients__a_multi_center_study.pdf
+# page: 2
+# purpose: Dense two-column body page with many line-wrap hyphenations; guards joinWrappedLines (compounds like high-risk/two-tailed/Short-axis stay hyphen-joined, soft-wraps compact to treat-ment, no space glued before and/or/nor)
+# block_count: 9
+
+--- block 0 [F] ---
+Shan et al. Journal of Translational Medicine (2025) 23:101Page 2 of 15
+--- block 1 [P] ---
+MR-FT RA strain in
+--- block 2 [P] ---
+on Left ventricular noncompaction (LVNC) is a rare, h et- erogeneous condition distinguished by a myocar dium with two distinct layers with noncompacted and com- pacted layers, pronounced myocardial trabecula tions, deep inter-trabecular recesses (noncompacted layer) connected to the LV chamber, and a thin compac ted epi- cardial layer [1, 2]. It can lead to serious cons equences, including ventricular arrhythmias (VAs), h eart fail- ure (HF), cardiac-related death, and sys temic embo- lisms [3]. Although it has been nearly 30 ye ars since it was first described as a clinical entity, the prognosis for patients remains uncertain [4]. Sedagha t-Hamedani F et al. carried out a study and found LVNC patients exhib- ited a greater frequency of cardiovascu lar incidents and seemed to have a poorer outcome than those with dilated cardiomyopathy (DCM) who were ag e- and sex- matched [5]. Despite being the primary progn ostic indicators for LVNC patients, left ventricular eje ction fraction (LVEF) and late gadolinium enhan cement (LGE) sometimes exhibit a poor correlation with cl inical outcomes [6, 7]. Consequently, risk categoriza tion for LVNC is ambigu- ous and challenging; better tools
+--- block 3 [P] ---
+sment need to be explored. The right atrium is esse ntial for maintaining proper cardiac hemodynamics an d regulating ventricular fill- ing. It performs three
+--- block 4 [P] ---
+od during ventricular systole and atrial diastole; (2) act ing as a conduit, permitting blood to enter the ventricular c avity passively in the early stages of ventricular diastol e; and (3) acting as a booster pump, pumping blood int o the right ventricle actively during late ventricular dia stole [8, 9]. Although physiologically significant, info rmation about the prognostic significance of right atrial (RA) function in LVNC patients is lacking. Being t he non-invasive benchmark for measuring the morphology and function of ventricles, cardiac magnetic resonance ( CMR) could offer insights into prognosis, tis- sue pro perties, morphology, and function [10–12]. Car- diac magnetic resonance feature tracking (CMR-FT) is an in novative approach that assesses myocardial defor- mati on by tracking the movement of tissue voxels [13], which has been shown to be a sensitive marker for evalu- a ting aberrant cardiac deformation [14]. Moreover, RA st rain derived from this technique holds potential pre- d ictive significance in several cardiovascular diseas es, for instance, dilated cardiomyopathy (DCM), arrh yth- mogenic right ventricular cardiomyopathy (ARVC), an d heart failure [15–17]. Nevertheless, the prognostic si
+--- block 5 [P] ---
+or- oughly explored in large, multicenter research. There fore, this research sought to assess the prognostic significance of C
+--- block 6 [F] ---
+6 Introducti a reservoir, holding the return of systemic venous blo
+--- block 7 [F] ---
+for risk assesg- nificance of RA strain in LVNC patients hasn’t been th
+--- block 8 [F] ---
+basic functions throughout the cardiac cycle. (1) acting as

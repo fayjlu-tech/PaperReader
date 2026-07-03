@@ -1,0 +1,41 @@
+JOURNAL OF THE AMERICAN COLLEGE OF CARDIOLOGY VOL. 76, NO. 6, 2020
+
+0 Lette
+
+rsPerivascular
+
+ndexStratifies Cardia
+
+-CT StudyCoronarycomputed tomography angiogr aphy (CTA)is a rst-lineinvestigation in suspected c oronary ar- tery disease (1,2).Further to the detectio nof luminalstenosis,coronary CTAcancharacterize d istinct high- riskplaque(HRP)featuresasso
+
+rse events (3). Coronary in ammation, akey d river of athero-scleroticplaque formationandruptur e, inhibits lipid accumulation in adjacentadipocyt es,resulting in a3-dimensional gradientinthe aq ueous orlipidcon-tent oftheperivasculara dipose tissue. Thesein ammation-inducedchange s can be quantied asperivascularattenuation gradie ntsusingthe coronaryCTA–derivedFatAtten uationIndex (FAI) (4). Perivascular FAIhas incr ementalprognostic valuebeyondtraditional risk factors,asshownintheCRISP-CT(Cardiov ascularRiskPredictionusing Computed Tomography ) study(5). However, it is unclear whethertheFA
+
+des incrementalvalue toHRP.Wenow present a posthocanalysisin which we stratify the CRISP-C T studypopulation basedon: 1) thepr esence(HRPþ)orabsence(HRP–)ofHRP (denedas $1 of th e following:positive remodeling,low-attenuat ion plaque,spotty calci cationor napkin-ringsign anywhere along thecoronary tree); and 2)high vers uslowperivascular FAI (Figure 1A).Vessel -speci c perivascular FAImapping was perfor med around theproximalright coronaryarteryandle ft anterior descendingartery using theCaRi-HEART algorithmas previously described(4,5), and thestu dypopulation was split in high (FAIhigh) versus low (FAIlow) groups basedonvalidatedFAI threshol ds(5). As per our prior work (5), theleft mains
+
+ISSN 0735-1097/$36.0
+
+th andanatomy. The study was approved by the local Institutional Review Boards (ClevelandClin
+
+committee of theF riedrich-AlexanderUniversity Erlangen-Nürnberg)
+
+608 [41.1%]women) followed over5.32.1years, 74
+
+ery FAIcutoff of–70.1 Houns eld units(5), FAIhigh/ HRPþ patientshada 7.3-foldhigher adjusted r iskof cardiac mortalitycomparedwith theFAI low/HRP–referencegroupafteradjustmentfo r age, sex, hypertension, hypercholesterolemia, di abetes mellitus,smoking,epicardialobe sity,and modi ed DukeCoronaryArtery Disease
+
+en among FAIhigh/HRPþpatients(hazardratio [HR]: 7.33;95% con denceinterval[CI]:3.22 to16.67;p <0.001) and FAIhigh/HRP– patients (HR:5.65; 95% CI:2.65to12.03; p< 0.001)compar edwith the FAIlow/HRPþ group.Similar trends w ereobservedwhen stratifying the patientpopulation basedon the perivascularFAI around theleftan teriordescending artery,for acutoffof–79.1H ouns eld units (for FAIhigh/HRPþ patients, HR: 5.29; 9 5% CI:2.10 to 13.32; p < 0.001; for FAIhigh/HRP – patients, HR:3.92; 95%CI:1.69 to9.23; p < 0. 001; for FAIlow/HRPþ pati ents,HR:0.56; 95% CI:0.14to 2.24;p¼ 0.42) (refe
+
+,040 patientsfrom the Clevelandsubcohort(me an age 51.614.0 years,914 [44.8%] women) with av ailable data on nonfatal myocardialinfarction,theH R (vs.FAIlow/HRP–pa- tients) for acomposi te endpointofcardiac mortalityandnonfatalmyocard ialinfarction(n¼ 65eventsover amean follow-up of 4.47 2.28 years)was5.58for FAIhigh/HRP– patie nts (95% CI:2.87 to 10.83; p < 0.001), 3.59for FAIhigh/HRPþ patients (95% CI:1.56 to 8.27; p¼0.003), and0.83 for FAIlow/HRPþ patients(95% CI:0.38 to1 .80; p¼0.64). Finally, ina subgroup analysis of1 ,415patientswith coronary ar-terycalcium scoring, FAIhigh/HRP– remained associ- atedwith a signi cantlyhigher cardiacmortality risk (HR :8.45;95%CI:1.63to43.70;p¼ 0.01) whencomparedwithFAIl
+
+Fat Attenuation I ic Institutional ReviewBoard17-915 and ethics
+
+c Risk Associat . Among 3,912 patients undergoingclinicallyindi- c
+
+ed With High-Risk Pl atedcoronaryCTA(mean age55.713.7 years, 1,
+
+aques in the CRISP cardiac deathswererecorded.For a rightcoronaryart
+
+ciated withanincreased risk ofadve Index group (Figure1B). Ahigher riskwasalso se
+
+I provi rence: FAIlow/HRP–).In asensitivity analysisof2
+
+tem was not analyzed because of its variable leng ow/HRP– after further adjustment fo

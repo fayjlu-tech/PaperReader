@@ -1,0 +1,41 @@
+# Reflow snapshot
+# id: diagnostic_performance_p1
+# pdf: Diagnostic_performance_of_cardiac_magnetic_resonance_segmental_myocardial_strain_for_detecting_microvascular_obstruction_and_late_gadolinium_enhancement_in_patients_presenting_after_a_ST_elevation_myocardial_infarction_.pdf
+# page: 1
+# purpose: Frontiers asymmetric title page: narrow left metadata sidebar + wide main article column
+# block_count: 17
+
+--- block 0 [P] ---
+n is permitted which d oes not comply with th ese terms. TYPE Original Res
+--- block 1 [P] ---
+earch PUBLISHED 14 July 2
+--- block 2 [P] ---
+022 DOI 10.3389/fcvm.2022.
+--- block 3 [P] ---
+909204 Diagnostic performance o
+--- block 4 [P] ---
+f cardiac magnetic reso
+--- block 5 [P] ---
+nance segmental myocardial stra
+--- block 6 [P] ---
+in for detecting microv
+--- block 7 [P] ---
+ascular obstruction and late ga
+--- block 8 [P] ---
+dolinium enhancement
+--- block 9 [P] ---
+in patients presenting after a ST-elevation myocardia l infarction Christoph Gräni1*†, Anselm W. Stark 1†, Kady Fischer2 , Monika Fürholz1, Andreas Wahl1, Sophie ro G A. Erne1 , Adian T. Huber3, Dminik P.u ensch2, René Vollenbroich1 , Andrea Ruberti1, Steph an Dobner1, Dik Heg4 , Stephan Windecker1, Jonas Lanz1 and Thomas Pilgrim1 1Department of C ardiology, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland, 2Department of Anesthesiology and Pain Medicine, Inselspital, University Hospital Bern, Universit Iy of Ber n, Bern, Switzerland, 3Department of Diagnostic, Interventional and Pediatric Radiology,nselspital, Ber n University Hospital, University of Bern,
+--- block 10 [P] ---
+Bern, Switzerland, 4Clinical Trials Unit, University of Bern, B ern, Switzerland Background: Microvascular obstruction (MVO) and L ate Gadolinium Enhancement (LGE) assessed in cardiac magnetic resonance (CMR) are associated with adverse outcome in patients with ST-elevation myocardial infarction (STEMI). Our aim was to anal yze the diagnostic performance of segmental strain for the detection of MVO and LGE. Methods: Patients with anterior STEMI, who underwent additional CMR were enrolled in this sub-study of the CARE-AMI trial. Using CMR feature tracking (FT) segmental circumferential peak strain (SCS) was measured and the diagnostic performan ce of SCS to discriminate MVO and LGE was assessed in a derivation and v alidation cohort. Results: Forty-eight STEMI patients (62 ± 12 years old ), 39 (81%) males, who underwent CMR (i.e., mean 3.0 ± 1.5 days) after pri mary percutaneous coronary intervention (PCI) were included. All patien ts presented with LGE and in 40 (83%) patients, MVO was additional ly present. Segments in all patients were visually classified and 146 (19%) segments showed MVO (i.e., LGE+/MVO+), 308 (40%) segments showe d LGE and no MVO (i.e., LGE+/MVO–), and 314 (41%) segments showed
+--- block 11 [P] ---
+OPEN ACCESS
+--- block 12 [P] ---
+EDITED B Y Grigorios Korosoglo u, GRN Klinik Weinheim, Germ
+--- block 13 [P] ---
+any REVIEWE D BY Moritz Montenb ruck, Katholisches Marienkrank enhaus GmbH, Germany Sorin Giusca, GRN Klinik Weinheim , Germany *CORR ESPONDENCE Chri stoph Gräni christoph.gra eni@insel.ch †These authors share fi rst authorship SP ECIALTY SECTION This article was submitted to Cardio vascular Imaging, a sect ion of the journal Frontiers in Card iovascular Medicine RE CEIVED 31 March 2022 ACCEPTED 30 June 2022
+--- block 14 [P] ---
+PUBLISHE D 14 July 2022 CITATION Gräni C, Stark AW, Fischer K, Fürholz M, W ahl A, Erne SA, Huber AT, Guensch DP, Vollenbroich R, Ruberti A, Dobner S, Heg D, Windecker S, Lanz J and Pilgrim T (2022) Diagnostic pe rformance of cardiac magnetic resonance segmental myocardial str ain for detecting microvascular obstruction and late gadolinium e nhancement in patients presenti ng after a ST-elevation myocardial infarctio n. Front. Cardiovasc. Med. 9:
+--- block 15 [P] ---
+909204. d oi: 10.3389/fcvm.2022.909204 COPYRIGHT © 2022 Gräni, Stark, Fisch er, Fürholz, Wahl, Erne, Huber, Gue nsch, Vollenbroich, Ruberti, Dobner, He g, Windecker, Lanz and Pilgrim. This is an open-access article distrib uted under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduc tion in other forums is permitted, p rovided the original author(s) and the copyright owner(s) are credited an d that the original publication in this journal is cited, in accordance w ith accepted academic practice. No use, distribution or reproductio
+--- block 16 [F] ---
+no LGE (i.e., LGE–). Diagnostic perfrmnce of SCS for

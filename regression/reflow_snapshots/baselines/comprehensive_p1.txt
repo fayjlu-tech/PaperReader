@@ -1,0 +1,25 @@
+# Reflow snapshot
+# id: comprehensive_p1
+# pdf: Comprehensive_characterization_of_cardiac_contraction_for_improved_post_infarction_risk_assessment_.pdf
+# page: 1
+# purpose: Known-good title page control from handoff
+# block_count: 9
+
+--- block 0 [P] ---
+www.nature.com/scientificreports
+--- block 1 [P] ---
+OPEN Cmprehensive characterizati o
+--- block 2 [P] ---
+on of cardac contractonor impro ii f
+--- block 3 [P] ---
+ved post‑infarcionisk assess t r
+--- block 4 [P] ---
+ment Jorge Corral Acero 1*, Pablo Lamata 2*, Ingo Eitel 3,4,5, Ernesto Zacur 1, Ruben E vertz 6,7 , Torben Lange 6,7, Sören J. Backhaus 8,9, Thomas Stiermaier 3,4,5, H olger Thiele 10 , Alfonso Bueno‑Orovio 11, Andreas Schuster 6,7,
+--- block 5 [P] ---
+12 & Vicente Grau 1,12 This study aims at identifying risk-related patterns of left ventricular c ontraction dynamics via novel volume transient characterization. A multicenter cohort of AM I survivors (n = 1021) who underwent Cardiac Magnetic Resonance (CMR) after infarction was co nsidered for the study. The clinical endpoint was the 12-month rate of major adverse cardiac eve nts (MACE, n = 73), consisting of all-cause death, reinfarction, and new congestive heart failure. Car diac function was characterized from CMR in 3 potential directions: by (1) volume temporal transie nts (i.e. contraction dynamics); (2) feature tracking strain analysis (i.e. bulk tissue peak contraction) ; and (3) 3D shape analysis (i.e. 3D contraction morphology). A fully automated pipeline was dev eloped to extract conventional and novel artificial-intelligence-derived metrics of cardiac contracti on, and their relationship with MACE was investigated. Any of the 3 proposed directions demonstrat ed its additional prognostic value on top of established CMR indexes, myocardial injury markers, bas ic characteristics, and cardiovascular risk factors (P < 0.001). The combination of these 3 directio ns of enhancement towards a final CMR risk model improved MACE prediction by 13% compared to clini cal baseline (0.774 (0.771—0.777) vs. 0.683 (0.681—0.685) cross-validated AUC, P < 0.001). The study evidences the contribution of the novel contraction characterization, enabled by a fully aut
+--- block 6 [P] ---
+omated pipeli ne, to post-infarc tion assessment. Ab breviations 2D Two-dimens ional 3D Three-dimensional AI A rtificial intelligence AMI Acute myocardial infarction AU C Area under the receiver -operator characteristic curve C-index Concordance index CMR Cardiac magnetic resonance CMR-FT CMR myocardial feat ure tracking CU RE Circumferential unifo rmity ratio es
+--- block 7 [P] ---
+timate ED End-diastole EDV End-diastolic volume ES End-systole 1Department of Engineering Science, Ins titute of Biomedical Engineering, University of Oxford, Oxford, UK. 2Department of Digital Twins for Healthcar e, School of Biomedical Engineering and Imaging Sciences, King’s College London, 4th Floor North Wing, St Thom as’ Hospital, London SE1 7EH, UK. 3Medical Clinic II, Cardiology, Angiology and Intensive Care Medicine, Uni versity Heart Centre Lübeck, Lübeck, Germany. 4University Hospital Schleswig-Holstein, Lübeck, Germa ny. 5German Centre for Cardiovascular Research (DZHK), Partner Site Hamburg/Kiel/Lübeck, Lübeck, G ermany. 6Department of Cardiology and Pneumology, University Medical Centre Göttingen, Georg-August Unive rsity, Göttingen, Germany. 7German Centre for Cardiovascular Research (DZHK), Partner Site Lower Saxony, Göttingen, Germany. 8Department of Cardiology, Campus Kerckhoff of the Justus‑Liebig‑University Giessen, Kerckhoff-Clinic, Bad Nauheim, Germany. 9German Center for Cardiovascular Research (DZHK), Partner Site Rhin e-Main, Bad Nauheim, Germany. 10Department of Internal Medicine/Cardiology and Leipzig Heart Science, Heart Centre Leipzig at University of Leipzig, Leipzig, Germany. 11Department of Computer Science, University of Oxford, Oxford, UK. 12These authors jointly supervised this work: Andreas Schuster a
+--- block 8 [P] ---
+nd Vicente Grau. *email: jorgecorralacero92@gmail.com; pablo.lamata@kcl.ac.uk Sc ientific Reports

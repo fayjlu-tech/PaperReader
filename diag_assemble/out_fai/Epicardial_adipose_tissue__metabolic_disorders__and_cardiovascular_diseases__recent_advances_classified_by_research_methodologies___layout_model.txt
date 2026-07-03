@@ -1,0 +1,36 @@
+[Text] Received:14March2023 DOI:10.1002/mco2.41
+
+[Section-header] 3 REVI
+
+[Section-header] EWEpicardialadiposetissue,metabolicdisorde rs, andcardiovasculardiseases:recentadva ncesclassifiedbyresearchmethodol
+
+[Code] ogies YujieSong1,#YanzhenTan1,#MengDeng2,# Wenj uShan2 WenyingZheng1BingZhang1JunCui1 LeleFeng1 LeiShi1 MiaoZhang1 YingyingLiu1 Yang Sun2,∗
+
+[Text] WeiYi1,∗ 1DepartmentofCardiovascula rSurgery, XijingHospital,TheFour thMilitary MedicalUniversity,
+
+[Section-header] evelTal
+
+[Text] entsSpecialSupportPlan Abstract Epicardialadiposetissue(EAT)islocate dbetweenthemyocardiumandvisceral pericardium. Theunique anatomyand phy siology of theEATdeterminesits great potentialin locallyinfluencing adjac ent tissues suchasthemyocardiumandcoronaryarteries.Classifiedbyres earchmethodologies,thisstudyreviews thelatestresearchprogressontherole ofEATincardiovasculardiseases(CVDs),particularlyinpatientswithmetaboli cdisorders.Studiesbasedonimagingtech- niquesdemonstratedthat increased EATamount in patientswith metabolic disordersisassociatedwithhigh erriskofCVDsandincreasedmortality.Then, in-depthprofilingstudiesindic atethatremodeledEATmayserveasalocalmedi- atorofthedeleteriouseffectsof cardiometabolicconditionsandplaysacrucial roleinCVDs.Further,invitroc oculturestudiesprovidedpreliminaryevidencethattheparacrineeffectof remodeledEATonadjacentcardiomyocytescanpro- motetheoccurrenceandp rogressionofCVDs.Consideringtheimportantrole ofEATinCVDs,targeti ngEATmightbeapotentialstrategytoreducecardio- vascularrisks.Severalint erventionshavebeenprovedeffectiveinreducingEAT amount.Ourreviewprovi desvaluableinsightsoftherelationshipbetweenEAT, metabolicdisorders,and CV Ds,as well as an overview of t
+
+[Text] Xi’an,China 2DepartmentofGeneralMed icine,Xijing Hospital,TheFourthMi litaryMedicalUniversi
+
+[Section-header] ty,Xi’an,China
+
+[Text] ∗CorrespondenceWeiYi,Department ofCardiovascularSurgery,XijingH ospital,TheFourthMilitaryMedicalUnive rsity,
+
+[Text] Xi’an710000,China. Ema
+
+[Text] il:yiwei@fmmu.edu.cn YangSu n,DepartmentofGeneral Medicine,Xi jingHospital,TheFourthMilitaryMedical Univer
+
+[Text] sity,
+
+[Text] Xi’an710000, China.Em
+
+[Section-header] ail:drsunyang@fmmu
+
+[Text] .edu.cnFundinginformation Nationa lNaturalScienceFoundationofChina, Grant/AwardNumbers:82170336, 818702 66,82000227;NationalHighL
+
+[Section-header] he metho
+
+[Text] dological constructsofEAT-relatedstudies. KEYWORDScardiovascu
+

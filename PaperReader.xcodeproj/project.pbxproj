@@ -1,0 +1,411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02E215318E4DFA7B2ADCDD37 /* PDFLibraryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45F165F0CBE0D1919FF11F07 /* PDFLibraryManager.swift */; };
+		0CD4BD8CFBF1AE624FC00A68 /* PaperReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A868DCFE0C27794D75863700 /* PaperReaderApp.swift */; };
+		1F9B3A4BD307B5C1C2D1424B /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5904684C510F65813E70ABBD /* KeychainStore.swift */; };
+		2FBE47FB6FF8A7BDAA885BD1 /* PaperChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8347B5FB4D978AB3DE0F1767 /* PaperChatView.swift */; };
+		31B65DB3EE15DC64DFB826D9 /* PaperAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38AF53726FB6BDF43A62BDDF /* PaperAIClient.swift */; };
+		4685B8EC59120AB35C78DA38 /* PDFReflowEngineLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950B4E9E3DB45AE55707DA25 /* PDFReflowEngineLayout.swift */; };
+		4994E7CBFF6A624EDFF0F03F /* LayoutModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EDBE4E3783EB52AE062AF0 /* LayoutModel.swift */; };
+		4CA425E64DBC07ACFA5A26D9 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8E0F747B16290AE56ADE3CC /* SignInView.swift */; };
+		505D3F620CC672B1A1C83A0E /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DC733CC40525813E9456649 /* LibraryView.swift */; };
+		656D1E8C4A4F5B3BF17DCAA5 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFC94F53BDE54FE52A5ECF81 /* PaywallView.swift */; };
+		666DF78C304D9A32EFBDCA94 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16510AB205241B560954F88D /* AppConfig.swift */; };
+		713D64389DD20597FBA66A09 /* AIResultSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7A1231344E0910298FC64B /* AIResultSheet.swift */; };
+		7781232DECB726DE0E870B8F /* PaperDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11C2E81B88E1CB9BD62E28B /* PaperDocument.swift */; };
+		8C974A13F486A957DA13F773 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045A46A2EF10D434AE1EE6B8 /* AuthManager.swift */; };
+		931A57AF5A7FE175B5625FEE /* HeronLayout.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 95BEDE558178829542C6FED6 /* HeronLayout.mlpackage */; };
+		A56C74B3C4AB2497BAE778CD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2463508E524E3D2944C6EED8 /* SettingsView.swift */; };
+		A753C5B2822A3FFDA8099485 /* PDFViewerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E0B0EED6302AC355031F8A /* PDFViewerView.swift */; };
+		AE16150C29765D70B971D7E5 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B4407F4B005DCBD9479C27 /* ChatMessage.swift */; };
+		C51158E2ACD06E0B73007B4C /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FC863131FFD65CFE86D335 /* SubscriptionManager.swift */; };
+		DBC891F98F168BEE9713E626 /* ReflowReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B55011242FB46ECFD605324A /* ReflowReaderView.swift */; };
+		F9447A5DA0E9ABD353273C31 /* PDFReflowEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A47BB866F6FD440E97E6AA7 /* PDFReflowEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		045A46A2EF10D434AE1EE6B8 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		16510AB205241B560954F88D /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		1CD6D0C9C891B58A4AB2269A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		23E0B0EED6302AC355031F8A /* PDFViewerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFViewerView.swift; sourceTree = "<group>"; };
+		2463508E524E3D2944C6EED8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2DC733CC40525813E9456649 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		38AF53726FB6BDF43A62BDDF /* PaperAIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperAIClient.swift; sourceTree = "<group>"; };
+		45F165F0CBE0D1919FF11F07 /* PDFLibraryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFLibraryManager.swift; sourceTree = "<group>"; };
+		4961684130A2127EC2F68A61 /* PaperReader.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PaperReader.entitlements; sourceTree = "<group>"; };
+		49FC863131FFD65CFE86D335 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		4A47BB866F6FD440E97E6AA7 /* PDFReflowEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReflowEngine.swift; sourceTree = "<group>"; };
+		5904684C510F65813E70ABBD /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		64EDBE4E3783EB52AE062AF0 /* LayoutModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutModel.swift; sourceTree = "<group>"; };
+		8347B5FB4D978AB3DE0F1767 /* PaperChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperChatView.swift; sourceTree = "<group>"; };
+		86683C37CFB8D683C7EEAA0B /* PaperReader.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PaperReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		90B4407F4B005DCBD9479C27 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		950B4E9E3DB45AE55707DA25 /* PDFReflowEngineLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReflowEngineLayout.swift; sourceTree = "<group>"; };
+		95BEDE558178829542C6FED6 /* HeronLayout.mlpackage */ = {isa = PBXFileReference; path = HeronLayout.mlpackage; sourceTree = "<group>"; };
+		9E7A1231344E0910298FC64B /* AIResultSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIResultSheet.swift; sourceTree = "<group>"; };
+		A868DCFE0C27794D75863700 /* PaperReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperReaderApp.swift; sourceTree = "<group>"; };
+		A8E0F747B16290AE56ADE3CC /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		B11C2E81B88E1CB9BD62E28B /* PaperDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperDocument.swift; sourceTree = "<group>"; };
+		B55011242FB46ECFD605324A /* ReflowReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflowReaderView.swift; sourceTree = "<group>"; };
+		FFC94F53BDE54FE52A5ECF81 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DB2D530D1EB3E0201D37012 = {
+			isa = PBXGroup;
+			children = (
+				45CD5161784A76C41FD37CF1 /* PaperReader */,
+				332F82572F781AF3D2AE43E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		332F82572F781AF3D2AE43E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				86683C37CFB8D683C7EEAA0B /* PaperReader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		35B7D0A7ACB578699A74FB79 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				95BEDE558178829542C6FED6 /* HeronLayout.mlpackage */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3D2FE5B2515F9F01118BB807 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				90B4407F4B005DCBD9479C27 /* ChatMessage.swift */,
+				B11C2E81B88E1CB9BD62E28B /* PaperDocument.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		45CD5161784A76C41FD37CF1 /* PaperReader */ = {
+			isa = PBXGroup;
+			children = (
+				1CD6D0C9C891B58A4AB2269A /* Info.plist */,
+				4961684130A2127EC2F68A61 /* PaperReader.entitlements */,
+				A868DCFE0C27794D75863700 /* PaperReaderApp.swift */,
+				3D2FE5B2515F9F01118BB807 /* Models */,
+				35B7D0A7ACB578699A74FB79 /* Resources */,
+				702C3181C14E57C652EFAFEF /* Services */,
+				CD718B6BE11041A45A291C40 /* Views */,
+			);
+			path = PaperReader;
+			sourceTree = "<group>";
+		};
+		702C3181C14E57C652EFAFEF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				16510AB205241B560954F88D /* AppConfig.swift */,
+				045A46A2EF10D434AE1EE6B8 /* AuthManager.swift */,
+				5904684C510F65813E70ABBD /* KeychainStore.swift */,
+				64EDBE4E3783EB52AE062AF0 /* LayoutModel.swift */,
+				38AF53726FB6BDF43A62BDDF /* PaperAIClient.swift */,
+				45F165F0CBE0D1919FF11F07 /* PDFLibraryManager.swift */,
+				4A47BB866F6FD440E97E6AA7 /* PDFReflowEngine.swift */,
+				950B4E9E3DB45AE55707DA25 /* PDFReflowEngineLayout.swift */,
+				49FC863131FFD65CFE86D335 /* SubscriptionManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CD718B6BE11041A45A291C40 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9E7A1231344E0910298FC64B /* AIResultSheet.swift */,
+				2DC733CC40525813E9456649 /* LibraryView.swift */,
+				8347B5FB4D978AB3DE0F1767 /* PaperChatView.swift */,
+				FFC94F53BDE54FE52A5ECF81 /* PaywallView.swift */,
+				23E0B0EED6302AC355031F8A /* PDFViewerView.swift */,
+				B55011242FB46ECFD605324A /* ReflowReaderView.swift */,
+				2463508E524E3D2944C6EED8 /* SettingsView.swift */,
+				A8E0F747B16290AE56ADE3CC /* SignInView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		84F6817D55EEA4B25E84B36D /* PaperReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAB1BBE9C4FA5133569B89C3 /* Build configuration list for PBXNativeTarget "PaperReader" */;
+			buildPhases = (
+				1D4B87CDED89B08EF8F91F8B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaperReader;
+			packageProductDependencies = (
+			);
+			productName = PaperReader;
+			productReference = 86683C37CFB8D683C7EEAA0B /* PaperReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		881748060D3D0F573A304C5C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					84F6817D55EEA4B25E84B36D = {
+						DevelopmentTeam = 3TT2U862VL;
+					};
+				};
+			};
+			buildConfigurationList = 5CC64B98EBF78C2716057410 /* Build configuration list for PBXProject "PaperReader" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1DB2D530D1EB3E0201D37012;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 332F82572F781AF3D2AE43E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				84F6817D55EEA4B25E84B36D /* PaperReader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D4B87CDED89B08EF8F91F8B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				713D64389DD20597FBA66A09 /* AIResultSheet.swift in Sources */,
+				666DF78C304D9A32EFBDCA94 /* AppConfig.swift in Sources */,
+				8C974A13F486A957DA13F773 /* AuthManager.swift in Sources */,
+				AE16150C29765D70B971D7E5 /* ChatMessage.swift in Sources */,
+				931A57AF5A7FE175B5625FEE /* HeronLayout.mlpackage in Sources */,
+				1F9B3A4BD307B5C1C2D1424B /* KeychainStore.swift in Sources */,
+				4994E7CBFF6A624EDFF0F03F /* LayoutModel.swift in Sources */,
+				505D3F620CC672B1A1C83A0E /* LibraryView.swift in Sources */,
+				02E215318E4DFA7B2ADCDD37 /* PDFLibraryManager.swift in Sources */,
+				F9447A5DA0E9ABD353273C31 /* PDFReflowEngine.swift in Sources */,
+				4685B8EC59120AB35C78DA38 /* PDFReflowEngineLayout.swift in Sources */,
+				A753C5B2822A3FFDA8099485 /* PDFViewerView.swift in Sources */,
+				31B65DB3EE15DC64DFB826D9 /* PaperAIClient.swift in Sources */,
+				2FBE47FB6FF8A7BDAA885BD1 /* PaperChatView.swift in Sources */,
+				7781232DECB726DE0E870B8F /* PaperDocument.swift in Sources */,
+				0CD4BD8CFBF1AE624FC00A68 /* PaperReaderApp.swift in Sources */,
+				656D1E8C4A4F5B3BF17DCAA5 /* PaywallView.swift in Sources */,
+				DBC891F98F168BEE9713E626 /* ReflowReaderView.swift in Sources */,
+				A56C74B3C4AB2497BAE778CD /* SettingsView.swift in Sources */,
+				4CA425E64DBC07ACFA5A26D9 /* SignInView.swift in Sources */,
+				C51158E2ACD06E0B73007B4C /* SubscriptionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		176867FAE6740ECFF9E28A20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3TT2U862VL;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6BB54F601FB147B2D41DA0E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PaperReader/PaperReader.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = PaperReader/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heo.PaperReader;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8C0D1694C8491726A14E8FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3TT2U862VL;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E05D8F063296BD418AFCEDF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PaperReader/PaperReader.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = PaperReader/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heo.PaperReader;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5CC64B98EBF78C2716057410 /* Build configuration list for PBXProject "PaperReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8C0D1694C8491726A14E8FD /* Debug */,
+				176867FAE6740ECFF9E28A20 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BAB1BBE9C4FA5133569B89C3 /* Build configuration list for PBXNativeTarget "PaperReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BB54F601FB147B2D41DA0E1 /* Debug */,
+				E05D8F063296BD418AFCEDF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 881748060D3D0F573A304C5C /* Project object */;
+}

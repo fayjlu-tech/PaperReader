@@ -1,0 +1,57 @@
+REVIEW
+
+l6,West Wing, Universityof Oxford, Oxford OX39DU,England;andDepartmentof A. (e-mail:charalambos.antoniades@cardio
+
+icalResearch Centre, Ox ford, England.Conflictsof interest are listed attheend
+
+ignificantimprovementin cardiacriskdiscrimination beyond
+
+modeling, furtherexpandingthe value of PVATphenotypingas
+
+an importan
+
+readout in modern CCTAanalysis.©RSNA, 2021Coronar t yarterydisease(CAD) as aprecursorof myocar-dial in farction(MI) has a significant impact on survival andquali ty of life andis further associatedwith a signifi-ca nt health-relatedeconomic burden (1). Traditionally, funct ional tests (ischemiatests) werethefirst-lineexami- na tions for the investigation ofstablechest pain (2). As opposed tofunctional imaging, coronary CTangio graphy(CCTA)provides“anatomic” information by detectin gcoronaryatheroscleroticplaques, even when theseare n ot associatedwith significantmyocardialischemia. Followi ng the results from large observationalstudies(3–5)and ra n- domized trials (eg, the ScottishCTof the Heart trial) (4),CCTA is now widelyaccepted asa first-line invest igational toolfor thedetection of CAD according to bo thnational (National Institutefor Health andCare Excel lence) and international (European Societyof Cardiolo gy)guidelines(1,2).Recentstudies have estimatedthat the adoptionof theNational Institute for Health andC are Excellence guidelines in the United Kingdom maysa veupto £16 mil-lion inhealth care expenditure byproposing CCTAasafirst-linediagnostic test for the investigation of stable chest pain (1,6). This shift isalso reflected inthe mostrecent Eu- ropeanSociety ofCardiologygui delines,in whichCCTA has been upgradedtoa class I r ecommendationin thein-vestigationofchronic corona ry syndromes,sothatnon- invasive functional imaging andCCTAare bothaccepted as appropriate first-line tests . Despitethat,CCTA and functional imaging are notneces
+
+Internal Medicine,School of Medicine,Yale University,New Haven,Conn
+
+traditionalrisk factors, such ascoronarycalcium, high-risk plaque features
+
+sarily interchangeable. Forinstance, early “asymptomati c” stages ofCAD that are notassociatedwithsignifi cantischemiamay bedetectedwith CCTAbutnotwith fun ctional imaging(2).Interms offlow-limiting stenosi s, the CT-derivedfractionalflow re- serveadds func tional dimension to CCTAby providing anoninvasive assessme ntof thehemodynamic significanceofcoronary atherosclerosis (7), astheCT-derivedfraction-al flow reserve is stro ngly related with the invasivereference standard measurement of thefractionalflow reserve (8,9). Inthe absenceof ischemia,the optimal diagnosticapproach anddownstreammanagementfor“low-risk” individuals attheearliest stages of coronary atherosclero- sisrem ainsunclear.Thecoronary artery calcium (CAC)score prov ides awidelyusedtool for the earlydetectionof ather osclerosis inasymptomaticindividuals, withwell- establis hed prognostic valuein primary prevention (10). However ,despiteits valueasa risk modifier, theCAC scorecanno t excludethe presenceof noncalcified(yetpossibly high- risk) plaques (11) and seems toincrease when patients re ceivetreatments thatlower cardiovascular risk, such asstatins(12). Notably, studies suggest that approxima tely50%of MIevents occur in patients without obstructi vecoronary atherosclerosiswhenvulnerableplaquesrupt ure or erode (13).By imaging the plaque anatomy, rather than its downstreamhemodynamic effects(suchasinfunc tional imaging),CCTAhasfacilitated adeeper understandin g ofthe “unstable plaques,” focusing on their distin ct struc- tural and morphologic characteristics (ie,
+
+Assessing Cardiovascular Risk by Usingthe Fat Attenuatio
+
+n Index in Coronary CT Angiograp
+
+hy LauraV. Klüner,MD, M Sc • EvangelosK. Oikonomou, MD, D Phil • Charalambos Antoniades,
+
+MD, PhDFromthe Divisionof CardiovascularMedicine(L.V.K., E.K.O., C.A.)andAcuteVascular ImagingCentre (C.A.),Radcliffe DepartmentofMedicine, Leve
+
+(E.K.O.). ReceivedOctober24,2020;revision requestedDecember 3;revision received January4, 2021; acceptedJanuary20.Address correspondencetoC.
+
+v.ox.ac.uk). C.A.issupportedby theBritishHeart Foundation (grants FS/16/15/32047 and TG/19/2/34831) andtheNationalInstituteforHealth Research OxfordBiomed
+
+of this article. Radiology: Cardiothoracic Imaging 2 0 21; 3(1):e200563 •https://doi.org/10.1 1 48/ryct.202120
+
+0563 •Content codes: CoronaryCTangiography(CCTA)hasevolved into afirst-line diagnostictest for theinvestigationof chest
+
+pain.Despite advancestowardstandardizing the reporting ofCCTAthrough theCoronary Artery Disease Reportingand Data Sy
+
+stem (or CAD-RADS) tool, theprognosticvalueof CCTA inthe earlieststages ofatherosclerosisremains limited. Translationalwork onth
+
+e bidirectional interplaybetweenthecoronary arteries andthe perivascularadipose tissue (PVAT) hashighlightedPVAT as an in vivo
+
+molecular sensorofcoro-nary inflammation. Coronary inflammationis dynamically associatedwithphenotypicchanges inits
+
+adjacent PVAT, whichcan nowbe detectedasperivascularattenuation gradients at CCTA. These gradients arecaptured and quanti
+
+fied throughthe fat attenuation index(FAI),aCCTA-based biomarkerofcoronary inflammation.FAI carriessignificant progno
+
+sticvalue inbothprimaryandsec- ondary prevention (patientswithandwithoutestablished coronary arterydisease)and offersas
+
+, orthe extentofcoronaryatheroscle-rosis.Thankstoits dynamicnature, FAImaybeusedas amarkerof diseaseactivity,withobse
+
+rvationalstudies furthersuggesting that it trackstheresponse toanti-inflammatory interventions.Finally, radiotranscriptomics
+
+tudies haverevealedcomplementaryradiomic patterns of PVAT,which detectmorepermanent adverse fibroticandvascularPVAT re
+
+high-riskplaque[HRP] features). However, there remainsanunmet need todevelop more

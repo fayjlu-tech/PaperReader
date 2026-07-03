@@ -1,0 +1,81 @@
+MedicalImageAnalysis91 (2024)102999
+
+Contentslists available
+
+t Medical
+
+dia AVDNet: Joint coronary arteryand vein
+
+icalconsis
+
+Zhanga,e a SenseTime Research, Beijing, 100 080, Chinab SenseBrainTechnology, NJ,
+
+00029,Chinad Department of Computer Science, Rutgers University, N J, 08854,USAe ShanghaiArtificial Intelligence Laboratory, Shanghai,
+
+200032, ChinaA R T ICLEINFO
+
+T MS C: 41 ithms,evendeep learning based ones, A05 41A10 65D0565D17 Keywords: Coronary CT angiogr aphyVessel segmentation Artery andvein disentangl topology consistency. We
+
+tionforfollow-up research.1. Introduction Cardiovasculardisease s(CVDs) are theleading cause of death glob-ally(WHO,2021).C VDs refer toa group of disordersoftheheart and blood vessels, an d coronaryarterydisease(CAD) is oneofthem. CAD happens whe n the major blood vessels that supply your heartbecomedamagedor diseased dueto thebuildupofplaques.It often develops overdecade s without a noticeable problem untilpatients have a significant blocka geor aheartattack.Therefore, early diagnosisis criticaland c oronary computed tomography angiography (CCTA) isan effective an d commonly used imagingmethodfor this purpose.Seg- mentationofcor onary arteries from CCTA images is avital step before the centerlineex traction, plaque detection,andstenosis quantification in a typical diagnosispipeline.Researchon automatic and objective vessel ext
+
+loodvesselsinmedical
+
+esses:wangwenji@sensetime.com (W. W ang),xiaqing@sensetime.com (Q.Xia). 1 htt
+
+t 2022;Receivedinrevisedform
+
+at ScienceDirec
+
+Image Analys
+
+segmentation with topolog
+
+to obtainaccurate arteries. However,it isnot always feasible tore-s
+
+alsodesign anovelinverse distanceweighted dice (IDD)loss function torecover
+
+reviewed and divided vessel segmentation methods into sixmain categori es:pattern recognition techniques(Niki et al., 1993;Sar- waland Dhawan,1994), model-based approaches(van der Weide et al.,2001), t racking-based approaches (ToliasandPanas, 1998), artificial intellig e nce-based approaches (Stansfield, 1986), neuralnetwork-baseda pproaches(Nekovei and Sun, 1995;Hunter et al., 1995) and mis- cellan eous b tu e-likeobjectdetection approaches (Kompatsiarisetal., 20 00). However,traditionalvascular segmentation methods are time- con suming, parameter-sensitive, andthus difficult to achieve the de- sired accuracyonunseencases with various diseases and imagear- tifa cts.Thislimits the large-scale dataanalyticsandintegrationwith clinical systems. Theadvance indeep learning brings new ideas forsegmenting b
+
+is journal homepage: www.elsevier.com/locate/me
+
+tencyWenjiWanga, QingXiaa, ∗, ZhennanYan b, ZhiqiangHua, YinanChena, Wen
+
+Zhengc , Xiao Wangc,Shaoping Niec,DimitrisMetaxasd,Shaoting
+
+08540, USA c Center forCoronary ArteryDisease, BeijingAnzhen Hospital,Capital Medical University, Beijing, 1
+
+A B cy Inverse distance weights CoronaryCTangiography (CCTA) is an effectiveand non-invasive methodfor corona
+
+S T ryartery disease diagnosis. Extractingan accurate coronaryartery tree from CCTAimage isessentialfor
+
+R A C centerline extraction,plaquedetection,and stenosis quantification.Inpractice,data quality varies. Sometime
+
+s, thearteriesand veins have similarintensities and locate closely, whichmayconfuse segmentation algor
+
+canthepatientfor better imagequality. In this paper,wepropose an artery and vein disentanglemen
+
+t network(AVDNet)for robustand accurate segmentation by incorporatingthe coronary veininto the segmentati
+
+on task. This isthe first work tosegment coronary artery and veinatthe same time.The AVDNetconsists o
+
+f an image based vessel recognitionnetwork(IVRN) and atopology based vesselrefinement network (TVRN).
+
+ementTopology consisten IVRN learns to segment thearteries andveins, whileTVRN learns to correct the segmentationerrorsbasedon
+
+more thinvessel branches and preserve the vascular boundaries. Extensive experimentsare conducted on
+
+a multi-center datasetof700patients. Quantitative and qualitativeresults demonstrate the effective
+
+nessof theproposedmethodby comparingit with state-of-the-art methodsanddifferent variants. Predicti
+
+on results of the AVDNet onthe Automated Segmentation ofCoronary Artery Challenge dataset are avaliab
+
+elat https://github.com/WennyJJ/Coronary- Arter
+
+y-Vein-Segmenta ractionhas been carried out for decades.Kirbas and Quek (2004)
+
+images. Inparticular, researchers have adopted ∗Correspondingauthor. E-mail addr
+
+ps://asoca.grand-challenge.org/ https://doi.org/10.1016/j.media.2023.102999 Received 10Augus
+
+28 September 2023;Accepted 10 October2023Availab

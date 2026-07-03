@@ -1,0 +1,91 @@
+PrognosticUtilityofCardiacMRIMyocardialStrainParameters
+
+d Cardiomyopathy:A
+
+dy HokShing Tang, MBBS1,Chi
+
+n Ng, BMBS1,2 Cardiothoracic
+
+ginalRe
+
+cardiomyopathy, ­featuretracking, ische
+
+ongitudinal strainSubm itted: Aug 15, 2022Revision re quested:Sep 5, 2022 Revision received:Oct3,2022 cepted:Oct 19, 2022First publis ed nlin:Nov2,2022Version
+
+of record:Feb 15, 2022Anelectroni c supplementisavailableonlineat doi
+
+.org/10.2214/AJR.22.28415. H. S. Tangand C.
+
+. utedequal- lyto thiswork. C H. Leehas received speaker’sfees fromAstraZenec , Bayer, EliLilly,and SanofiAventis. D. J. Pennellreceives researchf nd ng fr m Siemens Healthineers.M. Y. Ng hasreceived educational grants fromCi r Cardiovascular Imaging,Bayer, GEHeal thcare, TeraRecon,Arterys, and Lode and speaker fees from ­Boerhinger Ingel- he im.Theremainingauthors declarethatthe re are no other disclosures relevan
+
+mentation of FT when performing cardiac MRI inpatientswith D CM. Tanget al. C ardiac MRI Myocardial StrainP
+
+arameters Cardiothoracic ImagingOriginal ResearchTangHS,Kw n CT,He J, et al. ARRSis accredited bythe Accredita tion Council for Continuing Medical Education (ACCME) toprovidecontinuing medical educationacti vitiesfor physicians. The ARRSdesignates thisjournal-ba sedCME activityfora max- imumof 1.00AMA PRA Category1
+
+aim only the creditcommensuratewiththeextent of their parti cipationintheactivity.To accessthe
+
+article for credit,followt
+
+with the onlineversion of this article. doi.org/10.2214/A
+
+MulticenterStu
+
+Ting Kwan, MBBS1, JianlongHe,MD2, Pan PanNg, MBBS3, Siu HanJojoHai, MBB
+
+Imaging · Ori
+
+t to the suject atterof this artice. BACKROUN.Priorsmall singe-cente st udies have yielded conflicting results re- gardingthe prognosticsignificance of my
+
+n patientswith dilated cardiomyopathy (DCM). OBJECTIVE.The purpose ofthis stud y was toevaluate theprognosticutilityofFT parameters on cardiac MRI inpatien tswithiscemic an nonishemic DCMandtode- erminethe h d c t optimalstrainparameterforoutcome prediction. METHODS. This retrospectivestudy
+
+o n ) l v r n a i ( ) s than50% who underwent cardiac MRIat anyoffourcenters fromJanuary 2011 to D ecember 2019.CardiacMRI parameters weredeterminedbymanualcontouring.In addition ,software-based FT wasused tocalculatesixmyocar-dial strain parameters (LV andright ve ntricular[RV]global radial strain, globalcircumfer- ential strain,and globallongit udinal strain [GLS]). Lategadolinium enhancement (LGE)was also evaluated. Patients we
+
+italization.Cox regressionmodelswere used to determine associa tions betweenstrain parameters and thecompositeoutcome. RESULTS.Mean LV E
+
+e compositeotcomeoccurred in 20 atints (125 daths, 5 heart-falurehospitaliztions u 2 p e e 9 i a s i a t e i i e d p i rs f composite outcome (hazard ratio [HR] = 0.92–1.16;allp< .05). Inmultivariable mod els that includedage, corrected LVand RV end-diastolic volume,LV andRV EF, andpre sence ofLGE, the onlystrain parameterthatwasa significantin-dependentpredict or ofthe compositeoutcomewas LV GLS (HR= 1.13,p =.006); LV EF andpresenceof LGEwerenot independent predictorsofthe composite outcomeinthe models (p > .05). A L GS V L threshold of–6.8% hadsensitivityof 62.6%and spec ificityof62.6% inpredicting the composite outcomerateat 4.0 years. CONCLUS ION.LV GLS,derivedfrom FTon cardiacMRI,is a s
+
+CLINICALIMPACT. This study strengthens the bodyof evidencesupportingthe cli
+
+0:524–538 ISSN-L 0361–803X/23/2204–524© AmericanRoentgen RaySociety524 |www.ajronl ine.orgDilatedcardiomyopathy (DCM),characterized by leftventricular (LV)dilatatio
+
+forheart transplant[1,2]. Although outcomes in patients with DCMhavemarkedlyimprove din re- centdecades, patientswithDCM continuetohave anincreased mortality riskfrom a vari- etyofcauses, includingheartfailure–relatedmortality and sudden death[3].Systol
+
+action (EF),isa significantprognostic marker ofvarious clinical outcomes in pa e tintswithDCM[4]. Cardiac MRIrepresents thereferencestandard testfor determi ningcardiacchambervolumesandEF[5], providingmoreprecise and reproduciblemeasu rements than echo-cardiography[6]. CardiacMRIhelps categorize DCM intoischemicand
+
+ement (LGE) [7]. In addition, MRI-basedfeature tracking (FT)uses cine images totrack myocardial features duringthe cardiaccycle and allowsthe assessment ofmyocardial defo
+
+in Patients WithIschemic and Nonischemic Dilate
+
+S4 ,Fung YuJamesKwok,MBBS1, HoFungSze,MBBS1, Man Hon So,MBBS1,HongYip Lo,M
+
+BBS5 , Ho Tung Ambrose Fong, BSc1, EricYuk Fai Wan, MSc,PhD6,7,Chi-Ho Lee,MD8,9,Esther YeeTak Yu,
+
+MBBS6 , YeeTakAlta Lai, MBBS10,Chun Yin Jonan Lee, MBChB3,Siu Ting Leung,MBBS10,11, HiuLam Chan,
+
+MBChB12,Hung Fat Tse,MD, PhD4,13, DudleyJ. Pennell, MD14,15, RaadH.Mohiaddin,MD, PhD16,17,RoxySenior,M
+
+D, DM16,17 , AndrewT. Yan, MD18,Kai-HangYiu,MD, PhD4,13,Ming-Ye
+
+search KeywordscardiacMRI, dilated b m l G D l r
+
+mic,l ocardial strain parametersderivedfromfea-ture tracking(FT)on cardiacMRIi
+
+Ac included 471 patients (medianage, 61years; 365 men,106 women) with ischemic (n= 2
+
+h o e 33) r noischemic(n =238 DCMand eft entic-ular(LV)ejectio frcton EF les
+
+T.Kwancontrib re assessed foracomposite outcome of all-cause mortal-ity and/or heart-failurehosp
+
+a F was 27.5%andmeanLV GLS was –6.9%.The medianfollow-upperiodwas1328 days.Th
+
+u i o ). All ix myocardalstrin parameers wer signifcant nde-pnent redcto o the
+
+nicalimple ignificant independentpredictor of adverse outcomes in patients with DCM.
+
+a nand im-pairedsystolic function,is themostcommon cause of heartfailure andneed
+
+Credit™.Physiciansshouldcl ic dys-function, typically assessed byejection fr
+
+he promptsassociated nonischemiccaus- es on thebasis ofthe presence and extentof late gadolinium enhanc
+
+JR.22.28415 AJR2023; 2 rmationandstrain

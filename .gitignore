@@ -1,0 +1,44 @@
+# ── macOS ──
+.DS_Store
+
+# ── Secrets / credentials (NEVER commit) ──
+.env
+*.env
+!*.env.example
+*.p8
+*.pem
+*.key
+*.mobileprovision
+
+# ── Databases / user data ──
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ── Python backend ──
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── Xcode: project.yml is the source of truth; .xcodeproj is tracked for
+#    frictionless builds, but per-user state and build products are not ──
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+
+# ── Swift build products (diagnostic + regression harness binaries) ──
+.build/
+**/.build/
+
+# ── Prototype render artifacts (regenerable via diag_layout/run_layout*.py;
+#    kept on disk, not tracked to keep the repo lean) ──
+diag_layout/out/
+diag_layout/out_docling/
+diag_layout/out_docling_hi/

@@ -1,0 +1,24 @@
+[Section-header] ERICAN COLLEGE OF
+
+[Section-header] OGY ISSN 0735-1097/$36.0
+
+[Text] 0 Lette
+
+[Text] th andanatomy. The study was approved by the local
+
+[Text] rsPerivascular ndexStr
+
+[Text] Fat Attenuation I ic Institutional Revie Cardia
+
+[Text] cRisk Associat ed With High-Risk Pl aques in theCRISP -CT StudyCoronarycomputed tomography angiogr aphy (CTA)is a rst-lineinvestigation in suspected c oronary ar- tery disease (1,2).Further to the detectio nof luminalstenosis,coronary CTAcancharacterize d
+
+[Text] riedrich-AlexanderUniversity Erlangen-Nür . Among 3,912 patients undergoingclinically in atedcoronaryCTA(mean age55.713.7 year 608 [41.1%]women) followed over5.32.1year cardiac deaths were recorded.For a rightcorona ery FAIcutoff of–70.1 Houns eld units(5), FA HRPþ patientshada 7.3-foldhigher adjust iskof cardiac mortalitycomparedwith th low/HRP–referencegroupafteradjustme r age, sex, hypertension, hypercholesterolemi abetesmellitus,smoking,epicardia
+
+[Text] istinct ciated w rse river
+
+[Text] e, inhibits lipid accumulation in adjacentad es,resulting in a3-dimensional gradientin ueous orlipidcon-tent oftheperivascu dipose tissue. Thesein ammation-induced s can be quantied asperivascularattenuation ntsusingthecoronaryCTA–derivedFat uationIndex (FAI) (4). Perivascular FAIha ementalprognostic valuebeyondtraditiona factors,asshownintheCRISP-CT(Ca ascularRiskPredictionusing Computed Tom ) study(5). However, it is unclear whether I provi des incrementalvaluetoHRP.Wenow pre posthocanalysisin which we stratify the T studypopulation basedon: 1) t esence(HRPþ)orabsence(HRP–)ofHRP (denedas $1 o e following:positive remodeling,low-att ion plaque,spotty calci cationor napkin-ri anywhere alongthecoronary tree); and 2)hi uslowperivascular FAI (Figure 1A).Ve -speci c perivascular FAImapping was med around theproximalright coronaryartery ft anterior descendingartery using theCaRi algorithmas previously described(4,5), and dypopulation was split in high (FAIhigh) v low (FAIlow) groups basedonvalidatedFAI t ds(5). As per our prior work (5), theleft tem was not analyzed because of its variable
+
+[Text] ipocyt <0.001) and FAIhigh/HRP– patients (HR:5.65; aq 95% CI:2.65to12.03; p< 0.001)compar lara edwith the FAIlow/HRPþ group.Similar trends w change ereobservedwhen stratifying the patientpopulation die basedon the perivascularFAI around theleftan Atten teriordescending artery,for acutoffof–79.1H s incr ouns eld units (for FAIhigh/HRPþ patients, HR: 5.29; 9 l risk 5% CI:2.10 to 13.32; p < 0.001; for FAIhigh/HRP
+
+[Text] rdiov – patients, HR:3.92; 95%CI:1.69 to9.23; p < 0. aphy 001; for FAIlow/HRPþ pati theFA ents,HR:0.56; 95% CI:0.14to 2.24;p¼ 0.42) (refe rence: FAIlow/HRP–).In asensitivity analysisof2 t a ,040 patientsfrom the Clevelandsubcohort(me SP-C an age 51.614.0 years,914 [44.8%] women) with av hepr ailabledata on nonfatal myocardialinfarction,theH f th R (vs.FAIlow/HRP–pa- tients) for acomposi enuat te endpointofcardiac mortalityandnonfatalmyocard ngsign ialinfarction(n¼ 65eventsover amean follow-up gh vers of 4.47 2.28 years)was5.58for FAIhigh/HRP– patie ssel nts (95% CI:2.87 to 10.83; p < 0.001), 3.59for for FAIhigh/HRPþ patients (95% CI:1.56 to 8.27; p¼0.003), andle and0.83 for FAIlow/HRPþ patients(95% CI:0.38 to1 ART .80; p¼0.64). Finally, ina subgroup analysis of1 thestu ,415patientswith coronary ar-terycalcium scoring, us FAIhigh/HRP– remained associ- atedwith shol a signi cantlyhigher cardiacmortality risk (HR mains :8.45;95%CI:1.63to43.70;p¼ 0.01) whencomparedwithFAIl leng ow/HRP– after further adjustment fo
+

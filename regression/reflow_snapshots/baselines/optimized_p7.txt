@@ -1,0 +1,201 @@
+# Reflow snapshot
+# id: optimized_p7
+# pdf: Optimized_Prognosis_Assessment_in_ST_Segment_Elevation_Myocardial_Infarction_Using_a_Cardiac_Magnetic_Resonance_Imaging_Risk_Score.pdf
+# page: 7
+# purpose: Dense reference/body page control; catches over-broad title/sidebar heuristics
+# block_count: 97
+
+--- block 0 [F] ---
+7 Stiermaier et al CMR Risk Score in STEMI
+--- block 1 [P] ---
+Disclosure s Non rom Refere
+--- block 2 [P] ---
+093/eur
+--- block 3 [P] ---
+:1091. doi: 10.1136/
+--- block 4 [P] ---
+ial substudy. Circu late microvascular obstruc- tion assessed by magnetic ing on long-term outcome after ST-elevation myocardial infarction: a
+--- block 5 [P] ---
+eoancc r- d sch S,imi Y, deah S, Guteet
+--- block 6 [P] ---
+O, Merl N, Waldnmer S, Höer M, Koh equlae ofcute myocrdil infarcion regar resonance imaging. Eur Heart i K, Ahtrski K, Bøtke HE, Kim WY,l :brvational study. Eur Heart J Cardiov
+--- block 7 [P] ---
+se Rés-Cabau Pat P, Rf
+--- block 8 [P] ---
+diovascular magnetic resonance. y CMR imaging after ST-segment elevation myocardial infarctio
+--- block 9 [P] ---
+Eitel I, Desch S, Schuler G. Intracoronary versus intravenous bolu s abciximab during primary percutaneous coronary intervention in pati ents with acute ST-elevation myocardial infarction: a randomised trial. Lancet. 2012;379:923–931. doi: 10.1016/S0140-6736(1 1)61872-2. 14. Thiele H, Wöhrle J, Neuhaus P, Brosteanu O, Sick P, Prondzinsky R, Birkemeyer R, Wiemer M, Kerber S, Schuehlen H, Klei nertz K, Axthelm C, Zimmermann R, Rittger H, Braun-Dullaeus RC, Lauer B, Burckhardt W, Ferrari M, Bergmann MW, Hambrecht R, Sch uler G; Abciximab Intracoronary versus intravenously Drug Applicatio n in ST-Elevation Myocardial Infarction (AIDA STEMI) Investigators. In tracoronary com- pared with intravenous bolus abciximab application du ring primary per- cutaneous coronary intervention: design and ratio nale of the Abciximab Intracoronary versus intravenously Drug Appli cation in ST-Elevation Myocardial In farction (AIDA STEMI) trial. Am Heart J. 2010;159:547– 554. doi: 10.1016/j.a hj.2009.12.038. 15. Eitel I, Wöhrle J, Suenkel H, Meissner J, Ker
+--- block 10 [P] ---
+R, Neuhaus P, Brosteanu O, de Waha S, Desch S, Gutberlet M, Schuler G, Thiele H. Intracoronary compared with intravenous bolus abciximab application during primary percutaneous coronary intervention in ST-segm ent elevation myocardial infarction: cardiac magnetic resonance substu
+--- block 11 [P] ---
+: 10.106/j.jac20130048. 16. Etel I, Siermaier T, Rommel P, Fuernau G, Sandri M, Mangner N, Linke A, Erbs S, Lurz P, Boudriot E, Mende M, Desch S, Schuler G, Thiele H. Cardioprotection by combi ned intrahospital remote ischaemic perconditioning andostcondi tioning in ST-elevation myocardial in- farction: the randomized LIPSIAONDITIONIN trial. Eur Heart J. 20136:304930
+--- block 12 [P] ---
+resonance imag and acute infarct size measurement by de- layed en co hancement-mnetic reonancemaging. Jm Coll Cardiol. 20064:1641–1
+--- block 13 [P] ---
+, Ducrocq G, Fernandez-Aviles F, Gerhlick AH, Gianuzzi P, Ha vorsen S Huber K, Juni P, Kastrati A, Knuuti J, Lenzen MJ, Mahaffe y KW, Valgimigli M, van ‘t Hof A, Widimsky P, Zahger D. EC Guidelines
+--- block 14 [P] ---
+n elevatin Eur Heart J. 2012;33:2569–2619. 19. Lee KL, Wodlief LH
+--- block 15 [P] ---
+TO-I Inestigators. Circulation. 1995;91:1659–1668.0. Grothues F, Sm ith GC,oon JC, Bellenger NG, Collins P, Klein HU, Pennll DJ. Co
+--- block 16 [P] ---
+with two-dimensional echocar
+--- block 17 [P] ---
+, Adiyaman A, Timmer JR, Dambrink JH, Kok M, Boeve WJ, Elvan A. Myocard
+--- block 18 [P] ---
+yrha innssemiyon J
+--- block 19 [P] ---
+chuster A, H KN, Kowallick JT, Beerbum P, Kutty S.ardivacula
+--- block 20 [P] ---
+ain: asses
+--- block 21 [P] ---
+R, Jerosch-Herold M. T1 mapping: basic techniques and clinical appli
+--- block 22 [F] ---
+nces 1. Jernberg T, Johanson P, Held C, Svennblad B, Lindbäck J, Wallent
+--- block 23 [F] ---
+in L; SWEDEHEART/RIKS-HIA. Association between adoption of evi
+--- block 24 [F] ---
+dence- based treatment and survival for patients with ST-elevation myo
+--- block 25 [F] ---
+cardial infarction. JAMA. 2011;305:1677–1684. doi: 10.1001/jama.2
+--- block 26 [F] ---
+011.522. 2. Di Bella G, Siciliano V, Aquaro GD, Molinaro S, Lombardi M,
+--- block 27 [F] ---
+Carerj S, Landi P, Rovai D, Pingitore A. Scar extent, left ventricular end
+--- block 28 [F] ---
+-diastolic volume, and wall motion abnormalities identify high-risk pa
+--- block 29 [F] ---
+tients with previous myocardial infarction: a multiparametric approach
+--- block 30 [F] ---
+for prognos- tic stratification. Eur Heart J. 2013;34:104–111. doi: 10.1
+--- block 31 [F] ---
+heartj/ ehs037. 3. Fox KA, Dabbous OH, Goldberg RJ, Pieper KS, Eagle
+--- block 32 [F] ---
+,ber S, Lauer B, Pauschinger M, Birkemeyer R, Axthelm C, Zimmermann
+--- block 33 [F] ---
+KA Van de Werf F, Avezum A, Goodman SG, Flather MD, Anderson F
+--- block 34 [F] ---
+A Jr, Granger CB. Prediction of risk of death and myocardial infarction
+--- block 35 [F] ---
+in the six months after presentation with acute coronary syndrome: p
+--- block 36 [F] ---
+rospective multina- tional observational study (GRACE). BMJ. 2006;333
+--- block 37 [F] ---
+jdy of the ADA STEMI tria J Am Col Cardiol. 2013;61:1447–1454. do
+--- block 38 [F] ---
+bm.38985.646481.55. 4. Morrow DA, Antman EM, Charlesworth A, CIl.li
+--- block 39 [F] ---
+airns R, Murphy SA, de Lemos JA, Giugliano RP, McCabe CH, Braun1c..1.it K
+--- block 40 [F] ---
+wald E. TIMI risk score for ST-elevation myocardial infarction: a con
+--- block 41 [F] ---
+venient, bedside, clini- cal score for risk assessment at presentatio
+--- block 42 [F] ---
+n: an intravenous nPA for treatment of infarcting myocardium early II tr p
+--- block 43 [F] ---
+lation. 2000;102:2031–2037. 5. de Waha S, Desch S, Eitel I, Fuernau G, Zachr CG5;–
+--- block 44 [F] ---
+J57. doi: 10.1093/eurheartj/ehv463. 17. Thiele H, Kappl MJ, Conradi S
+--- block 45 [F] ---
+au, Leuschner A, Gutberlet M, Schuler G, Thiele H. Impact of early vs
+--- block 46 [F] ---
+., Niebauer J, Hambrecht R, Schuler G. Reproducibility of chronic
+--- block 47 [F] ---
+mparison with traditional prog- nostic markers. Eur Heart J. 2010;31:26ags i A;7
+--- block 48 [F] ---
+60–2668645. doi: 10.1016/j.jacc.2005.11.065. 18. Steg PG, James SK, Atar D,
+--- block 49 [F] ---
+.oi: 1.93/euhrtj/ eh2. 6. Eitel I Desch S,unau G,iebrand Badano LP, Blomstrom-Lundqvist C, Borger MA, Di Mario C, Dickstein K
+--- block 50 [F] ---
+d010reaq47, Fer Hld
+--- block 51 [F] ---
+L, Gutberlet M, Schuler G, Thiele H. Prognostic significance and desnl
+--- block 52 [F] ---
+terminants of myocardial salvage as- sessed by cardiovascular magnetic,
+--- block 53 [F] ---
+rsne in auteeperfused myocarial infarction. J Am Coll CardiS
+--- block 54 [F] ---
+ol. 2010;55:2470– for the management
+--- block 55 [F] ---
+2479. doi: 10.1016/j. jacc.2010.01.049. 7. Eitel I, Kubusch K, Strohm O, of acute myocardial in- farction in patients presenting with ST-segme
+--- block 56 [F] ---
+De Mka Wabrl M, Schuler G, Friedrich MG, Thto.o,
+--- block 57 [F] ---
+iee H Topol EJ, Weaver WD, Betriu A, Col J, Simoons M, Aylward, Van d Wer F
+--- block 58 [F] ---
+l. Prognostic value and determinants of a hypointense infarct core Pef
+--- block 59 [F] ---
+i T2-wig, Califf RM.redicor of 30-day mortality in the era of repfusion for
+--- block 60 [F] ---
+nehted cardiac magnetic resonance in acute reperfused ST-eleva Ptser a
+--- block 61 [F] ---
+tcute myocardial i
+--- block 62 [F] ---
+ion-myocardial infarction. Circ Cardiovasc Imaging. 2011;4:3n
+--- block 63 [F] ---
+54–362. doi: 10.1161/CIRCIMAGING.110.960500. 8. Hombach V, Grebefarction. Results from an international trial of 41,021 patients. GUS
+--- block 64 [F] ---
+keeaihcs M, Wöhrle J, Kestler HA. Sv 2
+--- block 65 [F] ---
+e aaatd- ing cardiac structure and f Me
+--- block 66 [F] ---
+unctiomparison of interstudy reproducibility of cardiovascular magnetic resonac
+--- block 67 [F] ---
+n and their prognostic significance as as- sessed by magneticne
+--- block 68 [F] ---
+J 2005;25–diography in normal subes andntients wthearilure or
+--- block 69 [F] ---
+.6:49557. doi: 10.1093/eurheartj/ehi147. 9. Lønborg J, Vejlsjct i pai ht fa
+--- block 70 [F] ---
+trup N, Kelbæk H, Holmvang L, Jørgensen E, Helqvist S, Saunamäk left ventricular hypertrophy. Am J Cardiol. 2002;90:29–34. 21. Demirel F
+--- block 71 [F] ---
+aovAr Cemmensen P, Engstrøm T. Final ii
+--- block 72 [F] ---
+nfarc sal scar characteristics base onadiac maetic reso- nancemag
+--- block 73 [F] ---
+tize measured by cardiovascular magnetic reso- nance in patientsd crgn ii
+--- block 74 [F] ---
+with ST elevation myocardial infarction predicts long- term clinicalng is associated with ventric
+--- block 75 [F] ---
+outcome an oseular tacharythmi patiet with ichic cardompathy. It Card
+--- block 76 [F] ---
+asc Imaging. 2013;14:387–395. doi: 10.1093/ehjci/jes271. 10. Wu E, Ortiz Jiol. 2014;177:392–399. doi: 10.1016/j.ijcard.2014.08.132. 22. Jolly
+--- block 77 [F] ---
+T, Tejedor P, Lee DC, Bucciarelli-Ducci C, Kansal P, Carr JC, Hol SS, James S, Džavík V, Cairns JA, Mahmoud KD, Zijlstra F, Yusuf S, Ol
+--- block 78 [F] ---
+ly TA, Lloyd-Jones D, Klocke FJ, Bonow RO. Infarct size by contrast enhivecrona GK, Renlund H, Gao P, Lagerqvist B, Alazzoni A, Kedev S, Sta
+--- block 79 [F] ---
+anced cardiac magnetic resonance is a stronger predictor of outcomes thnkovic G, Meeks B, Frøbert O. Thrombus aspiration in ST-segment- ele
+--- block 80 [F] ---
+an lef venvatinyocardial infarctio: a indiv
+--- block 81 [F] ---
+ttricular ejection fraction or end-systolic volume index: pro mnni
+--- block 82 [F] ---
+ospective cohortdual patient meta-analysis: thrombectomy trialists collaboration. Circula
+--- block 83 [F] ---
+study. Heart. 2008;94:730–736. doi: 10.1136/ hrt.2007.122622. 11. Larotion. 2017;135:143–152. doi: 10.1161/CIRCULATIONAHA.116.025371. 23. S
+--- block 84 [F] ---
+E,od J,ibroinret S, Proulx G, Nguyen CM, Dérora Cosr
+--- block 85 [F] ---
+y JP, Gleeton O, Roy L, Noël B, Barbeau G, Rouleau J, Boudreault JR, magnetic resonance myo
+--- block 86 [F] ---
+Amyot M, De Larochellière R, Bertrand OF. Predicting late myocar- diacardial feature tracking: concepts and clinical applications. Circ
+--- block 87 [F] ---
+l recovery and outcomes in the early hours of ST-segment elevation myo Cardiovasc Imaging. 2016;9:e004077. doi: 10.1161/ CIRCIMAGING.115.004
+--- block 88 [F] ---
+cardial infarction traditional measures compared with microvascular ob077. 24. Mangion K, Gao H, McComb C, Carrick D, Clerfond G, Zhong X, Lu
+--- block 89 [F] ---
+struction, salvaged myocardium, and necrosis characteristics by car-o X, Haig CE, Berry C. A novel method for estimating myocardial str
+--- block 90 [F] ---
+J Am Coll Cardiol. 2010;55:2459–2469. doi: 10.1016/j.jacc.2010.02.033. 12sment of deformation tracking against reference magnetic resonance met
+--- block 91 [F] ---
+. Eitel I, de Waha S, Wöhrle J, Fuernau G, Lurz P, Pauschinger M,hods in healthy volunteers. Sci Rep. 2016;6:38774. doi: 10.1038/ sre
+--- block 92 [F] ---
+Desch S, Schuler G, Thiele H. Comprehensive prognosis assessment bp38774. 25. Taylor AJ, Salerno M, Dharmakumar
+--- block 93 [F] ---
+n. J Am Coll Cardiol. 2014;64:1217–1226. doi: 10.1016/j.jacc.2014.06.1cations. JACC Cardiovasc Imaging. 2016;9:67–81. doi: 10.1016/j.jcm
+--- block 94 [F] ---
+194. 13. Thiele H, Wöhrle J, Hambrecht R, Rittger H, Birkemeyer R, Laug.2015.11.005. 26. Carrick D, Haig C, Rauhalammi S, Ahmed N, Mordi
+--- block 95 [F] ---
+er B, Neuhaus P, Brosteanu O, Sick P, Wiemer M, Kerber S, Kleinertz K, I, McEntegart M, Petrie MC, Eteiba H, Hood S, Watkins S, Lindsay M, Mahr
+--- block 96 [F] ---
+g/Download 1ed f7http://ocircimaging.ahajournals.e. by guest on November 11,

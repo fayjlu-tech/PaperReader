@@ -1,0 +1,38 @@
+[Section-header] N Comprehensive characterizati onofcardac contracton or impro i i f ved post‑infarcion isk assess t r
+
+[Section-header] OPE
+
+[Text] ment Jorge Corral Acero 1*,Pablo Lamata 2*,IngoEitel 3,4,5,ErnestoZacur1, RubenE vertz 6,7 , Torben Lange6,7, SörenJ.Backhaus 8,9, ThomasStiermaier 3,4,5,H olger Thiele 10, Alfonso Bueno‑Orovio 11,Andreas Schuster 6,7,
+
+[Text] 12&VicenteGrau 1,12 Thisstudy aimsat identifying risk-relatedpatterns of left ventricularc ontraction dynamics via novel volumetransient characterization.A multicentercohort of AM I survivors (n= 1021) whounderwentCardiacMagneticResonance(CMR) afterinfarction was co nsideredfor the study. The clinical endpointwas the12-month rate of major adversecardiac eve nts (MACE, n= 73),consisting ofall-cause death, reinfarction,and newcongestive heart failure.Car diacfunctionwas characterized from CMR in 3potentialdirections: by(1)volume temporal transie nts(i.e. contraction dynamics); (2)feature tracking strain analysis (i.e. bulktissue peak contraction) ; and (3) 3D shape analysis(i.e.3D contraction morphology). Afullyautomatedpipeline wasdev eloped toextract conventional and novelartificial-intelligence-derivedmetrics of cardiaccontracti on,and their relationship with MACE was investigated. Anyof the 3proposed directionsdemonstrat ed itsadditional prognostic value ontopof established CMR indexes, myocardialinjury markers, bas ic characteristics, andcardiovascular risk factors (P < 0.001).The combination of these 3directio ns ofenhancement towards afinalCMRrisk model improvedMACE prediction by 13% compared toclini cal baseline(0.774(0.771—0.777)vs. 0.683(0.681—0.685)cross-validatedAUC,P < 0.001). The study evidences thecontribution of thenovelcontractioncharacterization,enabledbya fully aut
+
+[Section-header] omatedpipeli
+
+[Key-Value Region] ne, tio bre iona rtif CAreau -ope C-inde magn ure REC rmi
+
+[Text] topost-infarc
+
+[Text] nassessment. Ab
+
+[Text] viations2D Two-dimens
+
+[Text] l 3D Three-dimensional AI A
+
+[Text] icial intel lig ence AMI Acute myocardialinfarction AU
+
+[Text] nder the receiver
+
+[Text] rator characteristic curve
+
+[Text] x Concordanceindex CMRCardiac
+
+[Text] etic resonanceCMR-FT CMR myocardialfeat
+
+[Text] tracking CU
+
+[Text] ircumferential unifo
+
+[Text] ty ratio es
+
+[Text] timateED End-diastoleEDV End-diastolicvolumeESEnd-systole 1Department of EngineeringScience, Ins titute ofBiomedicalEngineering,University ofOxford,Oxford, UK. 2Department of DigitalTwinsfor Healthcar e,School of Biomedical Engineering andImagingSciences,King’s College London, 4th FloorNorthWing, StThom as’Hospital, LondonSE1 7EH, UK. 3Medical Clinic II,Cardiology, Angiology and Intensive CareMedicine,Uni versityHeartCentre Lübeck, Lübeck, Germany. 4University Hospital Schleswig-Holstein,Lübeck,Germa ny. 5GermanCentre for Cardiovascular Research (DZHK), Partner Site Hamburg/Kiel/Lübeck,Lübeck, G ermany. 6Department of CardiologyandPneumology, University Medical CentreGöttingen,Georg-August Unive rsity,Göttingen,Germany.7GermanCentre forCardiovascularResearch(DZHK), Partner Site Lower Saxony, Göttingen,Germany.8Departmentof Cardiology,Campus Kerckhoff of theJustus‑Liebig‑UniversityGiessen, Kerckhoff-Clinic, Bad Nauheim, Germany. 9German Centerfor Cardiovascular Research (DZHK), Partner Site Rhin e-Main, Bad Nauheim,Germany. 10DepartmentofInternal Medicine/Cardiology and Leipzig HeartScience, Heart CentreLeipzig at University of Leipzig, Leipzig,Germany. 11Department of Computer Science, University of Oxford, Oxford,UK.12These authors jointly supervisedthis work:Andreas Schuster a
+

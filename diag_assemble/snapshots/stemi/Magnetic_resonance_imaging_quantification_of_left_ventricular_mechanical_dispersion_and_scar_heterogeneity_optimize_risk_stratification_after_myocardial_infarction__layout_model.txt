@@ -1,0 +1,26 @@
+[Section-header] RESEARCH
+
+[Section-header] OpenAccess
+
+[Picture] ,
+
+[Section-header] ween LVM and entrpy paraeters(p <0. D o m 00 forall).Magneic resonaneimaging 1 t c quatifiation of leftventricuar m n c l echanical disersio and scar eterogenei p n h
+
+[Text] ty optimize riskstratificationafter myocardial infarction Xiaoying Zhao1†,Li Zhang1†, LujingWang1
+
+[Section-header] theend
+
+[Text] of the articleAbstractBackground Leftventricular(LV) myocardialcontractionpatternscan beassessed using LV mechanical dispersion(LVMD),aparametercloselyassociated withelectricalactivation patterns. Despite its poten tialclinicalsignificance, limitedresearchhas beenconductedon LVMDfollowingmyocardialinfarction (MI).Thi sstudyaims to evaluatethe predictive value of cardiacmagneticresonance(CMR)-derivedLVMDfor adverseclinica l outcomes and to explore its correlation with
+
+[Text] myocardialscarheterogeneity.MethodsWeenrolled 181 post-MIpatients(median age: 55.7 years; 76.8% male) who underwent CMR examinations. LVMD was calculatedusing the CMR-feature tracking (CMR-FT)technique, defined as the standard deviation (SD)ofthe timefromthe R-wave peakto the negativestrainpeakacross 16 myocardi alsegments. Entropy was quantifiedusing an algorithm implemented withagenericPython package.The primary composite endpointsincluded suddencardiacdeath (SCD), sustained ventriculararrhythmias (V
+
+[Text] A), and new-onset heart failure(HF). ResultsOvera median follow-up of 31months, LVMD andborder zone (BZ ) entropydemonstrated relativelyhigh accuracy forpredicting theprimary composite endpoints,witharea under the curve(AUC)values of0.825and0.771,respectively. Patients withLVMDabove the cut-offvalue (86.955 ms) were s ignificantly morelikely toexperience the primarycomposite endpoints comparedto those withlowerLVMDvalues (p < 0.001).Multivariableanalysis identified LVMD as anindependentpredictor oftheprimary compositeendp oints after adjustingforentropy parameters, strain,and leftventricularejection fraction (LVEF)(hazardratio [HR]: 1. 014; 95%confidence interval[CI]: 1.003–1.024;p =0.010). A combined prediction modelincorporatingLVMD,BZ entropy,and LVEF achieved thehighest predictive accuracy, withan AUCof 0.871fortheprimarycomposite end points. Spearmanrankcorrelationanalysis revealedsignificant linear correlationsbet
+
+[Text] scularDisorders †Xiaoying Zhao and Li Zhangcontributed equally to this work andshould be considereda
+
+[Text] s co-first autho rs. *Correspo ndence: Xinxiang Zhao zhaoxi
+
+[Text] nxiang2918@outlook.com Full listof authorinformation isavailable at
+
+[Text] © The Author(s) 2024. Open Access This articleislicensed undera Creative Commons Attribution-NonCommercial-NoDerivatives 4. 0 InternationalLicense, which permits any non-commercial use, sharing,distribution and reproduction in any mediumor format,as longas y ou give appropriate creditto theoriginal author(s) and the source, providea linkto the Creative Commons licence, and indicateif you modified the licensedmaterial. You do nothavepermissionunderthis licence to shareadaptedmaterial derivedfromthis article orpartsof it.The imag es orother thirdpartymaterialin thisarticle are included inthearticle’sCreative Commons licence, unless indicated otherwise in acreditline tothe material. If materialis not includedinthe article’s Creative Commons licence and your intendeduseisnotpermitted by statutory regula tion orexceeds the permitted use,you willneedto obtainpermission directly from the copyrightholder.To view acopyof thislicence,visithttp://cr e a t i v e c o m m o n s . o r g / l i c e n s e s / b y - n c - n
+

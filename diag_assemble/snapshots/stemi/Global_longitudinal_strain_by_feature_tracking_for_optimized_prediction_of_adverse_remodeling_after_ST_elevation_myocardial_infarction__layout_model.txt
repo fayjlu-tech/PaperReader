@@ -1,0 +1,24 @@
+[Section-header] lResearchinC https://doi.org/10.1007 2 ORIGINAL PAP
+
+[Section-header] ER Global longitudinalstrainby feature trackingfor optimized predict ion of adverse remodeling after ST‑elevation myocardial infarc
+
+[Text] tionMartin Reindl1 · Christina Tiller1 · Magdalena Holzknecht1 ·Ivan Lechner1· Dorothea Eisner1 · LauraR i epl1· Mathias Pamminger2 ·Benjamin Henninger2 · AgnesMayr2 · Johannes P. Schwaiger3·GertKlug1· Axels Bauer1 BernhardMetzler1 · Sebastian J. Rein
+
+[Text] tadler1 ·Received: 7 February 2020 /Accepted: 8 April2020© Springer-Verlag GmbH Germany,partof Springer
+
+[Section-header] Nature 2
+
+[Text] 020 Abstract BackgroundTheroleof leftventricular(LV)myocardialstrain by cardiac magnetic resonance feature trac king(CMR-FT) for theprediction of adverseremodeling following ST-elevation myocardial infarction (STEMI),aswell as itsprognosticvaliditycomparedto LVejectionfraction(LVEF)and CMRinfarct severityparameters,isunclear. Thisstudy aimed toevalu- atetheindependentand incremental valueof LV strain by CMR-FTfor the prediction of adverse LVremode ling post-STEMI.MethodsSTEMIpatients treated with primary percutaneous coronary interventionwereenrolledinthispro spectiveobserva-tional study.CMR corelaboratory analysis was performed toassess LVEF,infarct pathologyand LVmyoc ardial strain. The primaryendpointwasadverseremodeling, defined as ≥ 20% increaseinLV end-diastolic volume from b aseline to 4months.ResultsFromthe 232 patientsincluded, 38 (16.4%) reachedthe primary endpoint.Globallongitudinal strain(GLS),global radial strain, andglobal circumferential strain were allpredictiveofadverseremodeling (p <0.01 for all), but onlyGLS was an independent predictorof adverseremodeling (oddsratio: 1.36[1.03–1.78]; p=0.028) afteradj ustment forstrain param-eters, LVEFand CMRmarkers ofinfarct severity.A GLS>−14%was associatedwith afourfold i ncreaseinthe riskforLV remodeling (odds ratio:4.16[1.56–11.13];p=0.005). Addition ofGLS to a baseline model comprising LVEF,infarct sizeand microvascular obstruction resulted in net reclassification improvement of 0.26 ([0.13–0 .38];p< 0.001) and integrateddiscriminationimprovement
+
+[Text] of 0.02 ([0.01–0.03]; p = 0.006).Conclusions In STEMIsurvivors, determinationofGLS usingCMR-FTprovides impor tantprognostic information for the development ofadverse remodelingthat isincrementalto LVEF and CMRmarkers ofinfarct severity. Cli
+
+[Text] nicalTrialRegistration NCT04113356. Keywords Cardiac magneticresonance imaging ·Myocardialstrain · ST-segment elevation myocardial i
+
+[Key-Value Region] , Anic artment ofIntern
+
+[Section-header] Teaching H
+
+[Text] ospital Hall in Tirol, Innsbruck, AustriaBackgroundMa jor improvements in early survivalafter ST-elevation myocardialinfarction (STEMI) havebeen achieved dur- in g thelastdecades [1–3]. The incidence of adverse left ven tricular (LV remodelngand heartfailureinthe long ertermremains, however, high with significant differences acrossseveral subgroupsof STEMI patients[4, 5]. Although remodeling processes are in partessentialfor proper infar ct healing, excessiveremodelingis related withheart fa ilureandincreasedmortality [6]. Earlyknowledgeof theindi-vidual riskof adverse LV remodelingandheart failurepost-STEMIist
+
+[Picture] hereforeedaeslirab
+

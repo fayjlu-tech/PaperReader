@@ -1,0 +1,44 @@
+[Section-header] earch PUBLISHED 14 July 2 022 DOI10.3389/fcvm.2022. 909204Diagnosticperformance o f cardia magnetic reso nance segmentalmyocardialstra in for detecting microv ascularobstruction andlatega d linium enhancement
+
+[Section-header] OPENACCESS
+
+[Text] EDITED B YGrigorios Korosoglo u, GRNKlinikWeinheim,Germ
+
+[Section-header] anyREVIEWE
+
+[Text] D BYMoritz Montenb c ruck,Katholisches Marienkrank enhaus GmbH, GermanySorin Giusca,GRN KlinikWeinheim
+
+[Text] , Germany *CORR
+
+[Text] ESPONDENCE Chri stophGränichristoph.gra
+
+[Text] eni@insel.ch†These authors share fi
+
+[Text] rst authorshipSP o
+
+[Text] ECIALTYSECTION This article was submittedto Cardio vascular Imaging,a sect ion of thejournal Frontiers inCard
+
+[Text] inpatientspresenting aftera ST-elevationmyocardia l infarctionChristoph Gräni1*†, Anselm W. Stark 1†,KadyFischer2, Monika Fürholz1,Andreas Wahl1,Sophie A.Erne1 ,AdrianT. Huber3, DominikP. Gu ensch2,René Vollenbroich1, AndreaRuberti1,Steph
+
+[Text] iovascul CEIVED31 March 2022 ACCEPTED 30 June 2022
+
+[Text] ar Medicine RE
+
+[Section-header] PDUB1L4ISJHu
+
+[Text] Ely 2022CITATION Gräni C, StarkAW, Fischer K, FürholzM, W a ahl A, ErneSA,HuberAT, GuenschDP, s Vollenbroich R,Ruberti A,Dobner S, n Heg D, Windecker S, Lanz J and Pilgrim T (2022)Diagnosticpe rformanceof cardiac magnetic resonancesegmental myocardial str ainfordetecting microvascular obstructionand lategadolinium e nhancementin patients presenti ngafter a
+
+[Text] n Dobner1,Dik Heg4 , Stephan Windecker1,Jonas Lanz1 and Thomas Pilgrim11Department of C ardiology, Inelspital,Bern University Hospital,Universityof Bern,Bern, Switzerland, 2Department of AnesthesiologyandPain Medicine,Iselspital,UniversityHospitalBern, UniversitIy ofBer n, Bern, Switzerland,3Department ofDiagnostic,Interventionaland Pediatric Radiology, nselspital,Ber n University Hospital,University of Bern,
+
+[Text] Bern,Switzerland,4ClinicalTrials Unit, University of Bern, B ern, SwitzerlandBackground: Microvascular obstruction (MVO) andL ate Gadolinium Enhancement(LGE)assessedin cardiac magnetic resonance (CMR) are associated withadverse outcome in patients with ST-elevation myocardialinfarction(STEMI).Ouraim was to anal
+
+[Text] ST-elevation myocardial infarctio n.Front. Cardiovasc. Med. 9:
+
+[Section-header] 909204. d
+
+[Text] oi: 10.3389/fcvm.2022.909204COPYRIGHT © 2022Gräni, Stark, Fisch er,Fürholz,Wahl,Erne, Huber, Gue nsch, Vollenbroich, Ruberti,Dobner,He g, Windecker,Lanz and Pilgrim. This is an open-access articledistrib utedunder the termsoftheCreative Commons AttributionLicense (CCBY). The use, distribution or reproduc tioninother forums ispermitted, p rovidedthe original author(s)and thecopyright owner(s) are credited an dthatthe original publicationin this journalis cited, in accordance w ithacceptedacademicpractice.No use, distributionorreproductio
+
+[Text] yze thediagnostic performanceof segmental strain for thedetection of MVO and LGE.Methods: Patientswith anteriorSTEMI, who underwentadditional CMR were enrolled inthissub-studyof theCARE-AMI trial. Using CMR featuretracking (FT) segmental circumferential peak strain(SCS)was measured and the diagnostic performan
+
+[Text] ce ofSCStodiscriminateMVOandLGE was assessed in aderivation andv alidation cohort. Results: Forty-eight STEMIpatients(62± 12years old ),39 (81%)males,whounderwent CMR(i.e., mean 3.0 ±1.5 days) after pri marypercutaneous coronary intervention(PCI) were included. All patien tspresented with LGE and in40 (83%)patients,MVO was additional lypresent.Segments inallpatientswere visually classifiedand 146 (19%)segments showedMVO (i.e., LGE+/MVO+),308 (40%) segments showe d LGEand no MVO (i.e., LGE+/MVO–), and 314(41%) segments showed
+

@@ -1,0 +1,36 @@
+[Section-header] Left Atrial Function with MRI Enables Prediction o f Cardiovascular Eventsafter Myocardial Infarction: Insigh
+
+[Text] ts fom he ADA STMI nd TATRT NSTMITri r t I E a O E
+
+[Text] alsAndreas Schuster,MD,PhD, MBA•SörenJ. Backha u s, MD•ThomasStier maier,MD • Jenny-Lou N l avarra,BScJohannes Uh l ig,MD,MPH • Karl-Phil ippRommel, MD• Alexande r Koschalka,BSc •Johanne g sT. Kowallick, M D Joachim Lotz,MD• M a tthias Gutberlet,MD • Boris Bigalke, MD, MBA• Sh e lby Kutty, MD,PhD , MHCM• GerdHas e nfuss,MD•Ho
+
+[Text] er Thiele, MD• Ingo Eitel,MD • •From theDepartmentof Cardiology,5th Floor,AcuteServices Building,RoyalNorth ShoreHospital,ReserveRoad,St Leonard’s, Th e KollingInstitute,Northern Clini- calSchool, Universityof Sydney,Sydney, NSW,2065,Australia(A.S.); Department ofCardiologyand Pneumology (A.S.,S.J.B., J.L.N.,A.K., G.H.)andInstitutefor DiagnosticandInterventionalRadiology (J.U.,J.T.K.,J.L.), UniversityMedicalCenter Göttingen, Georg-August University, Göttingen,Germany;German CenterforCardiovascular Research (DZHK), partner siteGöttingen, Göttingen,Germany(A.S., S.J.B.,J.L.N., A.K.,G.H.,J.U.,J.T.K., J.L.) ;UniversityHeart Center Lübeck,Medical ClinicII (Cardiology/Angiology/IntensiveCare Medicine),UniversityHospital Schleswig-Holstein, Lübeck,Germany (T .S.,I.E.);German CenterforCardiovas- cular Research(DZHK),partner site Hamburg/Kiel/Lübeck,Lübeck, Germany (T.S., I.E.); Departmentsof Internal Medicin e/Cardiology(K.P.R., H.T.) and Radiology (M.G.),HeartCenter Leipzig, University ofLeipzig,Leipzig,Germany; CharitéCampus BenjaminFranklin, Department of Cardiology,UniversityMedical CenterBer-lin, Berlin, Germany (B.B.);and Helen B.TaussigHeartCenter,The JohnsHopkins Hospitaland School of Medicine, B altimore,MD (S.K.). ReceivedMarch12,2019; revision requested May1;revision received July26; accepted August 5. Addresscorresponden
+
+[Text] ce toA.S. (e-mail:andreas_schuster@gmx.net).Supported bythe Ge
+
+[Text] rmanCenterfor Cardiovascular Research (DZHK). Conflicts o
+
+[Text] f interest are listedat the end of thisarticle so theeditorial by
+
+[Text] tps://doi.org/10.1148/radiol.2019190559• Content code: Background: Theroleofleft atrial (LA)performance inacute myocardial infarction(AMI)remainscontroversial.Cardiac MRImyo- cardial featuretracking (hereafter,MRI-FT) isamethod used to quanti fy myocardial fu
+
+[Text] nctionth reliableassessment of atrial function. Purpose:afterAMI.Toassess therelationship between LA functionassess atenables
+
+[Text] edwithMRI-FT andmajoradverse cardiovascularevents(MACE)Materials andMethods:Thissecondaryanalysis of two prospe ctive multicenter cardiac MRI studies (AIDA STEMI [NCT00712101]andTATORT NSTEMI [NCT01612312]) included1235stud yparticipants withST-elevation myocardial infarction(n =795)or non–ST-elevationmyocardial infarction(n = 440)between July 2008 and June 2013.All studyparticipants underwent primary percutaneous coronaryintervention.MRI-FT analyses wereperfor med in a core laboratory byresearchersblindedto clinical statustodetermineLAperformanceusingLAreservoirfunction pea k systolic strain(´s), LAconduit strain(´ e), andLAbooster pump function active strain(´a).TherelationshipofLA performance toa MACE within12 months afterAMI was evaluatedbyusing Coxproportional hazards
+
+[Text] modelsand area under thereceiver operatingcharacteristic curve (AUC).Results:Studyparticipants withMACE had wor seLAperformanceparameterscompared withstudyparticipantswithoutMACE(´s =21.2% vs 16.2%, ´e =8.8%vs 6.9%,´ a = 1 1.8%vs 10%; P , .001for all).All atrialparameterswere strongly associatedwithMACE(hazardratio[HR],´s =0.9,´e= 0.88, ´ a = 0.89; P, .001forall).For ´ s,acutoffof 18.8%was identifiedastheonly independent atrialparameter with whi chtopredict MACEafteraccountingforconfoundersandestablishedprognosticmarkers in adjusted analysis(HR,0.95;P =.02).The ´ s yieldedincremental prognosticvalue aboveleftventricular ejection fraction,global longitudin
+
+[Text] al strain,microvascular obstruction, and infarct size(AUC comparisons, P , .04for all). Conclusion: Feature trackingofcardiac MRI to derive left atrialpeak reservoirstrain provided incrementalprognostic value formajor adverse cardiovascular
+
+[Text] eventspredi
+
+[Text] ction versus established cardiac risk factorsafter acutem
+
+[Text] rialis available forthisarticle. Left ventricular( iomyopathyasan independent entity(4). sess systolicmy l volume iscommonly associated with cardio-infarction (AM s, suchas ischemic heartdisease, valvular adverse cardio ase, andheart failure (eg,dilated cardiomyopa-beop (5). ElevatedLAvolumehasbeen shown to predictwith ascularmortality(6) beyond LVEF afterAMI (7).tant rol functionimaging in patients with Volumetric atrial fun beyondatrial size andLV EF in ST-elevationmyoca cture infarction (STEMI) (8)andnon-STEMI (NSTEMI)(9).is
+
+[Text] ocardial infarction. ©RSNA, 2019 Online supplemental mate y LV)ejection fraction(EF) isused to as- of atrialcard ocardial function after acutemyocardialGreater atria I), and reduced LV EFis associated withvasculardisease vascularevents (1).Risk stratificationcan heartdise timized by assessing myocardial ventricular strain thy) incremental valueover LV EF,suggesting an impor- cardiov e of ventricular
+
+[Text] ction shows superiorpredictive value recent AMI(2,3). rdial Theimportance of left atrial(LA) functionand stru
+
+[Text] increasinglyrecognizedand hasled to theintroductionHowever, thesuperiorpredict
+

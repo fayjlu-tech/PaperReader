@@ -1,0 +1,42 @@
+[Section-header] AcceptedManuscript
+
+[Text] Title: Cardiac magneticresonanceimage-based classificati onof theriskofarrhythmiasinpost-myocardial infarct ionpati
+
+[Text] rhani AggelosK. KatsaggelosStein Ørn Leik Woie TrygveEf
+
+[Text] hor: Lasya PriyaKotuKjersti EnganReza Bo
+
+[Text] ents Aut
+
+[Text] ølPII:S0933-3657(15)
+
+[Text] test
+
+[Text] 0008
+
+[Text] 0-9DOI:http://dx.doi.org/doi:10.1016/j.artmed.201
+
+[Text] eference:AR
+
+[Text] 5.06.001 R
+
+[Text] ppear
+
+[Text] TMED1409Toa
+
+[Text] iveddate
+
+[Text] in:ARTMEDRece
+
+[Text] vised da
+
+[Text] :30-9-2013Re
+
+[Text] cepted da
+
+[Text] te:8-6-2015Ac
+
+[Text] te: 25-6-2015 Pleasecite this article as: LasyaPriya Kotu,Kjersti Engan, Reza Borhani,AggelosK.Katsaggelos, SteinOrn, LeikWoie,TrygveEf testol,Cardiac magneticresonanceimage-basedclassificationof therisk ofarrhythmiasin post-myocardialinfarction patients, Artificial Intelligence InMedicine (2015), http://dx.doi.org/10.1016/
+
+[Text] j.artmed.2015.06.001This isa PDF fileofan unedited manuscript thathasbeenacc eptedforpublication.As aservice toour customers weare providingthis earlyver sion of themanuscript. Themanuscript will undergo copyediting,typesetting,andrevie w of theresulting proof before itis publishedinits finalform. Please note that dur ing the production process errors may be discoveredwhich couldaffectthe content,and all legal disclaimers that a
+

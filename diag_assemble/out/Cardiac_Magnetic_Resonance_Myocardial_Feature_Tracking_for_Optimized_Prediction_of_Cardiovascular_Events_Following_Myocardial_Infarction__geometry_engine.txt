@@ -1,0 +1,25 @@
+JACC: CARDIOVASCULAR IMAGING R VOL.- ,NO.- ,20 ª2018 BY THE AMERICAN COLLEGE OF CARDIOLOGY FOUNDATION PUBLISHEDBYELSEVIE
+
+18Cardiac Magnetic Resonance Myocard
+
+ialFeature TrackingforOptim
+
+izedPrediction ofCardiovascularE
+
+vents FollowingMyocardial Infa
+
+rctionIngoEitel,MD,a,bThomas Stiermaier,MD,a,bTorbenLange,BSC,c,dKarl-PhilippRomm el, MD,eAlexander Koschalka,BSC, c,d JohannesT.Kowallick, MD,d,f Joachim Lotz, MD,d,fShelbyKutty, MD,P HD,MHCM,g MatthiasGutberlet, MD,hGerd Hasenfuß, MD,c,d HolgerThiele,MD,a,b Andreas Schuster, MD, PH
+
+D,MBAc,
+
+d,i ABSTRACT OBJECTIVESTheaimsofthe study were toassesstheprognostic signi cance of cardiac magne tic resonance myocardialfeaturetracking (CMR-FT)in a large multicenter study and to evaluate the mostpotentCMR-F T predictor of hard clinical events following myocardial i
+
+nfarction (MI). BACKGROUNDCMR-FTis anew method thatallows accurateassessment of globalandregionalcircumfe rential,radial, and longitudinal myocardial strain. Theprognosticvalueof CMR-FT in patients with reperfus
+
+ed MI is unknown.METHODS The studyincluded1,235 MI patients (n¼ 795withST-segment elevation MI and440 wit hnon–ST-elevation MI) at 15 centers.Allpatients were reperfused by primary percutaneouscoronaryinterve ntion. Central core laboratory–maskedanalyses wereperformed todetermine leftventricular(LV) circumferential, radi al, and longitudinal strain.The primaryclinical endpoint of the studywasthe occurrence of major adverse cardiac eventswithin 12 mo
+
+nths after infarction. RESULTS Patients with cardiovascular eventshad signicantly impaired CMR-FT strain valu es (p<0.001 for all). Globallongitudinalstrainwas identiedasthestrongest CMR-FT parameterof future cardiovas cular events andemergedasanindependent predictorof poor prognosis followingMIeven after adjustmentf orestablishedprognostic markers. Global longitudinal strainprovidedanincremental prognosticvalue for all-cause m ortalityabove LVejectionfraction (c-indexincreasefrom0.65to0.73;p¼0.04)and infarct size (c-indexincrease fr
+
+om 0.60to 0.78; p¼0.002). CONCLUSIONS CMR-FTis asuperior measure ofLVfunctionand performanceea rlyafter reperfusedMI withincremental prognostic value for mortalityover and above LVejection fraction andinfarct size. (Abciximabi.v. Versus i.c.in ST-segment elevation Myocardial Infarction[AIDASTEMI];NCT00712101; T hrombusAspiration in ThrOmbus Containing culpRIT Lesions inNon-ST-Elevation Myocardial Infarction [TATORT-NSTEMI];NCT01612312). (J Am Coll Cardiol Img 2018;-:-–-) ©2018by the American C
+
+ollege ofCardiologyFoundation.From theaUniversity HeartCenter Lübeck, MedicalClinic II (Cardiology/Angiology/IntensiveCa re Medicine),University Hospital Schleswig-Holstein, Lübeck, Germany;bGerman Centerfor Cardiovascular Research(DZHK), partner site Hamburg/Kiel/Lübeck,Lübeck,Germany;cUniversity MedicalCenter Göttingen, Department of Cardiologyand P neumology, Georg-AugustUniversity,Göttingen, Germany; dGermanCenter forCardiovascular Research(DZHK), partner site Göttingen, Göttingen,Germany; eUniversity ofLeipzig HeartCenter,Department ofInternal Medicine/Cardiology, Uni versityof Leipzig, Leipzig, Germany; fUniversity Medical Center Göttingen,Institutefor Diagnostic andIntervention alRadiology,Georg-AugustUniversity, Göttingen, Germany;gChildren’s Hospital andMedical Center, Universityof Nebrask a College of Medicine,Omaha, Nebraska;hDepartment ofDiagnostic and Interventional Radiology, University of Leipzig HeartCenter,Leipzig, Germany; andthe iDepartmentofCardiology,Royal North Shore Hospital, the Kolling Institute, Northe rn ClinicalSchool, University of Sydney,Sydney, Australia.Dr.Gutberlet has received speaker honoraria from Siemens, Phi lips,Bayer, and Bracco. All otherauthorshave reported that they have norelationships relevant to thecontents of this p aperto disclose.Drs.Eitel andStiermaiercontributed equ ally tothis work and arejoint rst authors. Manuscript received May 31, 2017; revisedmanuscriptreceived N ovember 15, 2017, acc pted November27, 2017. ISSN 1936-878X/$36

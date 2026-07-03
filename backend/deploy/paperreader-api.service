@@ -1,0 +1,14 @@
+[Unit]
+Description=PaperReader FastAPI backend
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/paperreader_backend
+ExecStart=/home/ubuntu/paperreader_backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8001
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

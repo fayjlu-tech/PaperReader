@@ -1,0 +1,73 @@
+MyocardialInfarction
+
+MD; JaninePöss, MD;Steffen Desch,
+
+nfarctioncohorts from 2 independent randomized controlled ludedleftventricular(LV)ejectionfraction, infarct
+
+ple riskscore thatshowed incrementalprognostic valueover
+
+des clear cutoffvalues for anincreasedrisk.Des pite considerableadvancesin the managementof patie nts with ST-segment–elevation myocardialinfarc-tion (STEM I) over the lastdecades, the risk of futurecar-diovascul ar eventsin STEMI survivors remains substantial.1Therefore, re search efforts have been directed to identifyhigh-riskpatient s and develop toolsfor optimized riskstratificationincludin g clinical scores,biomarkers, andmultimodality imag- ing app roaches.2–4 In recent years, cardiac magneticresonance(CM R) emerged as the mostaccurate andfeasiblenoninvasivem odality tocomprehensively assessfunctional, morphologi- cal, andmicrovascularalterationsaftermyocardial infarction. Consequently, theprognosticroleofCMRimagingwas evalu- ated in multiple studies. Particularly,left ventricularejec tion fraction (LVEF) and CMR markers ofmyocardial andmic ro- vascular damage (infarctsize [IS],microvascularobst ruc-tion [MO]) werestronglyand independentlyassociatedwi thadverse eventsafterSTEMI.5–11 Because mostofthesestudi evelop and validate asimpleCMR risk score based o
+
+Clinic II, UniversityHospital Schleswig-Holste in, RatzeburgerAllee160, 23538 Lübeck
+
+MD; HolgerThiele,MD;IngoEite
+
+trials (n=738 andn=458 patients, respectively) andinc size, andmicrovascular obstruction. Primary endpointwast
+
+clinical risk factors inST-segment–elevation myoc
+
+tion◼ prognosis ◼ risk factors sizes and weak combin edendpoints, theimpactof CMR parameters on clinical out come wasrecently evaluatedinan adequatelypoweredmultic enter STEMI studywithhardclini-calendpoints.12 The resul ts confirmed the previouslyreportedprognosticimplications andexpanded the bodyof evidence by showing incrementalv alue over andabove establishedclini- cal parameters and LVEF alone.12 These data underscore the potential of CMR imaging to improve risk stratificationin STEMIpatients an dsupport anextended use in clinical rou-tine. However, a broadimplementation requires incorpora-tion ofthese pr ognostic CMR markers in a risk-scoringmodelwhich is easy t o use andprovi esweresingle-centerinvestigatio ns with relatively small sampleSeeEditorial byArnold andMcCann See Clin ical Perspective Therefore,the aimofthis study was to d
+
+Optimized Prognosis Assessmentin ST-Segment–Elevatio
+
+n Myocardial InfarctionUsinga Cardiac Magnetic Resonan
+
+ce ImagingRisk Sc
+
+ore Thomas Stiermaier,MD; AlexanderJobs, MD; Suzanne de Waha,MD;GeorgFuernau,
+
+l, MD Background—Cardiacmagnetic resonance(CMR)demonstratedgreatpotential forthe predictionofmajoradverse c
+
+ardiac events (MACE)in ST-segment–elevation myocardialinfarction. Theaimofthis study was to developandval
+
+idate a CMR-based risk score for ST-segment–elevationmyocardialinfarction p
+
+atients. Methodsand Results—The scoringmodelwas developed and validated on ST-segment–elevation myocardial i
+
+he 12-month MACErate consisting ofdeath, reinfarction, andnew congestiveheart failure. Inthe derivation cohort,
+
+LV ejection fraction≤47%,infarctsize ≥19%LV, andmicrovascular obstruction≥1.4%LV wereidentified asthe best
+
+cutoff values for MACE prediction. Accordingtothehazardratiosinmultivariableregression analysis, theCMRrisksc
+
+ore wascreatedby attributing 1 pointfor LV ejectionfraction ≤47%, 1 point for infarct size ≥19%LV,and 2 points f
+
+or microvascular obstruction ≥1.4%LV. In thevalidation cohort,the score showed a good prediction ofMACE (areaunder
+
+the curve:0.76). Stratificationinto a low (0/1 point) and high-riskgroup (≥2 points) resulted insignificantly higher
+
+MACE ratesinhigh- riskpatients (9.0% versus 2.2%; P=0.001).Inclusion ofthe CMRscore in addition toa modelofclin
+
+icalriskfactors led toa significant increaseofC statisticsfrom0.74 to0.83 (P=0.037),a net reclassification improv
+
+ement of 0.18 (P=0.009), andan integrated discriminativeimpro
+
+vement of 0.04(P=0.010).Conclusions—Ourapproachintegrates theprognostic information ofCMR imagingintoa sim
+
+ardial infarction patients. Clinical Trial Registration—URL: http://www.clinicaltrials.gov. Unique identifiers:
+
+NCT00712101andNCT02158468. (Circ CardiovascImaging.2017;10:e006774. DOI: 10
+
+.1161/CIRCIMAGING.117.006774.)Key Words:heart ◼heartfailure ◼infarc
+
+ndata fromlarge, Received June6, 2017; acceptedSeptember 29,2017.From the UniversityHeart Center Lübeck, Medical ClinicII (Cardiology/Angi
+
+ology/IntensiveCareMedicine),University Hospital Schleswig-Holstein, Lübeck, Germany; and German Center for Ca
+
+rdiovascular Research(DZHK), PartnerSiteHamburg/Kiel/Lübeck, Germany. The Data Supplement isavailable at http://circimagi
+
+ng.ahajournals.org/lookup/suppl/doi:10.1161/CIRCIMAGING.117.006774/-/DC1.Correspondence toIngo Eitel,MD, UniversityHeartCenter Lübeck,Medical
+
+,Germany.E-mail ingo.eitel@uskh.de©2017 American HeartAssociation, Inc. CircCardiovasc Imagingis availab
+
+l

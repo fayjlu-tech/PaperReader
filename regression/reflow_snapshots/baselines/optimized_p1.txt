@@ -1,0 +1,81 @@
+# Reflow snapshot
+# id: optimized_p1
+# pdf: Optimized_Prognosis_Assessment_in_ST_Segment_Elevation_Myocardial_Infarction_Using_a_Cardiac_Magnetic_Resonance_Imaging_Risk_Score.pdf
+# page: 1
+# purpose: Known-good title page/control; should not trigger asymmetric sidebar guard
+# block_count: 37
+
+--- block 0 [F] ---
+Myocardial Infarction
+--- block 1 [P] ---
+MD; Janine Pöss, MD; Steffen Desch,
+--- block 2 [P] ---
+nfarction cohorts from 2 independent randomized controlled luded left ventricular (LV) ejection fraction, infarct
+--- block 3 [P] ---
+ple risk score that showed incremental prognostic value over
+--- block 4 [P] ---
+des clear cutoff values for an increased risk. Des pite considerable advances in the management of patie nts with ST-segment–elevation myocardial infarc- tion (STEM I) over the last decades, the risk of future car- diovascul ar events in STEMI survivors remains substantial.1 Therefore, re search efforts have been directed to identify high- risk patient s and develop tools for optimized risk stratification includin g clinical scores, biomarkers, and multimodality imag- ing app roaches.2–4 In recent years, cardiac magnetic resonance (CM R) emerged as the most accurate and feasible noninvasive m odality to comprehensively assess functional, morphologi- cal, and microvascular alterations after myocardial infarction. Consequently, the prognostic role of CMR imaging was evalu- ated in multiple studies. Particularly, left ventricular ejec tion fraction (LVEF) and CMR markers of myocardial and mic ro- vascular damage (infarct size [IS], microvascular obst ruc- tion [MO]) were strongly and independently associated wi th adverse events after STEMI.5–11 Because most of these studi evelop and validate a simple CMR risk score based o
+--- block 5 [P] ---
+Clinic II, University Hospital Schleswig-Holste in, Ratzeburger Allee 160, 23538 Lübeck
+--- block 6 [P] ---
+MD; Holger Thiele, MD; Ingo Eite
+--- block 7 [P] ---
+trials (n=738 and n=458 patients, respectively) and inc size, and microvascular obstruction. Primary end point was t
+--- block 8 [P] ---
+clinical risk factors in ST-segment–elevation myoc
+--- block 9 [P] ---
+tion ◼ prognosis ◼ risk factors sizes and weak combin ed end points, the impact of CMR parameters on clinical out come was recently evaluated in an adequately powered multic enter STEMI study with hard clini- cal end points.12 The resul ts confirmed the previously reported prognostic implications and expanded the body of evidence by showing incremental v alue over and above established clini- cal parameters and LVEF alone.12 These data underscore the potential of CMR imaging to improve risk stratification in STEMI patients an d support an extended use in clinical rou- tine. However, a broad implementation requires incorpora- tion of these pr ognostic CMR markers in a risk-scoring model which is easy t o use and provi es were single-center investigatio ns with relatively small sample See Editorial by Arnold and McCann See Clin ical Perspective Therefore, the aim of this study was to d
+--- block 10 [F] ---
+Optimized Prognosis Assessment in ST-Segment–Elevatio
+--- block 11 [F] ---
+n Myocardial Infarction Using a Cardiac Magnetic Resonan
+--- block 12 [F] ---
+ce Imaging Risk Sc
+--- block 13 [F] ---
+ore Thomas Stiermaier, MD; Alexander Jobs, MD; Suzanne de Waha, MD; Georg Fuernau,
+--- block 14 [F] ---
+l, MD Background—Cardiac magnetic resonance (CMR) demonstrated great potential for the prediction of major adverse c
+--- block 15 [F] ---
+ardiac events (MACE) in ST-segment–elevation myocardial infarction. The aim of this study was to develop and val
+--- block 16 [F] ---
+idate a CMR-based risk score for ST-segment–elevation myocardial infarction p
+--- block 17 [F] ---
+atients. Methods and Results—The scoring model was developed and validated on ST-segment–elevation myocardial i
+--- block 18 [F] ---
+he 12-month MACE rate consisting of death, reinfarction, and new congestive heart failure. In the derivation cohort,
+--- block 19 [F] ---
+LV ejection fraction ≤47%, infarct size ≥19%LV, and microvascular obstruction ≥1.4%LV were identified as the best
+--- block 20 [F] ---
+cutoff values for MACE prediction. According to the hazard ratios in multivariable regression analysis, the CMR risk sc
+--- block 21 [F] ---
+ore was created by attributing 1 point for LV ejection fraction ≤47%, 1 point for infarct size ≥19%LV, and 2 points f
+--- block 22 [F] ---
+or microvascular obstruction ≥1.4%LV. In the validation cohort, the score showed a good prediction of MACE (area under
+--- block 23 [F] ---
+the curve: 0.76). Stratification into a low (0/1 point) and high-risk group (≥2 points) resulted in significantly higher
+--- block 24 [F] ---
+MACE rates in high- risk patients (9.0% versus 2.2%; P=0.001). Inclusion of the CMR score in addition to a model of clin
+--- block 25 [F] ---
+ical risk factors led to a significant increase of C statistics from 0.74 to 0.83 (P=0.037), a net reclassification improv
+--- block 26 [F] ---
+ement of 0.18 (P=0.009), and an integrated discriminative impro
+--- block 27 [F] ---
+vement of 0.04 (P=0.010). Conclusions—Our approach integrates the prognostic information of CMR imaging into a sim
+--- block 28 [F] ---
+ardial infarction patients. Clinical Trial Registration—URL: http://www.clinicaltrials.gov. Unique identifiers:
+--- block 29 [F] ---
+NCT00712101 and NCT02158468. (Circ Cardiovasc Imaging. 2017;10:e006774. DOI: 10
+--- block 30 [F] ---
+.1161/CIRCIMAGING.117.006774.) Key Words: heart ◼ heart failure ◼ infarc
+--- block 31 [F] ---
+n data from large, Received June 6, 2017; accepted September 29, 2017. From the University Heart Center Lübeck, Medical Clinic II (Cardiology/Angi
+--- block 32 [F] ---
+ology/Intensive Care Medicine), University Hospital Schleswig-Holstein, Lübeck, Germany; and German Center for Ca
+--- block 33 [F] ---
+rdiovascular Research (DZHK), Partner Site Hamburg/Kiel/Lübeck, Germany. The Data Supplement is available at http://circimagi
+--- block 34 [F] ---
+ng.ahajournals.org/lookup/suppl/doi:10.1161/CIRCIMAGING.117.006774/-/DC1. Correspondence to Ingo Eitel, MD, University Heart Center Lübeck, Medical
+--- block 35 [F] ---
+, Germany. E-mail ingo.eitel@uskh.de © 2017 American Heart Association, Inc. Circ Cardiovasc Imaging is availab
+--- block 36 [F] ---
+l

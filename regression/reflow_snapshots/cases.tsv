@@ -1,0 +1,7 @@
+# id	pdf_filename_prefix	page	purpose
+# Keep this file small and high-signal. Paths are resolved under the supplied PDF corpus directory.
+diagnostic_performance_p1	Diagnostic_performance_of_cardiac_magnetic_resonance	1	Frontiers asymmetric title page: narrow left metadata sidebar + wide main article column
+comprehensive_p1	Comprehensive_characterization_of_cardiac_contract	1	Known-good title page control from handoff
+optimized_p1	Optimized_Prognosis_Assessment_in_ST_Segment_Elevation	1	Known-good title page/control; should not trigger asymmetric sidebar guard
+optimized_p7	Optimized_Prognosis_Assessment_in_ST_Segment_Elevation	7	Dense reference/body page control; catches over-broad title/sidebar heuristics
+prognostic_deformation_p1	Prognostic_value_of_myocardial_deformation_imaging	1	Known-good representative title page/control from handoff

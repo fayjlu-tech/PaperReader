@@ -1,0 +1,69 @@
+LiverInternational
+
+ORIGINAL ARTICLEOPENACCES
+
+ver Disease Progres ey1,2 LawrenceS. Friedma . Bethea2|Avinash R. Kamb n1,2,5Mukesh Harising
+
+Boston, Massachusetts,USACorrespondence:MukeshHarisinghani(mha 25 |Accepted: 4August 2025 Han dling Editor: Salvatore PettaFunding: Theauthorsreceived no s ment | p
+
+ofchronic liverdisease management.Methods:Patientsreferred sons; Kaplan–Meier analysesfordiseaseprogression and area under
+
+n guide management adjustments.= 1| Introduction Current cl inical practice guidelines highlight the importanceof identify permits use,distribution andreproduction in any medium, providedthe original work is properlycited. © 2025The Author(
+
+E. Shay1,2 | LauraE Andersson1,2 | Raymo I
+
+for abdominal imagingaspartofstandard-­of-­carewere eligibl thereceiver operating chara
+
+ightenedriskforadverse outcomes,including cirrho-sis and li ver-­relatedmortality [1]. Chronicliver diseases, ofwhich m etabolic dysfunction–associatedsteatotic liverdisease (MASL
+
+S Real-­World AssessmentofLiver Corrected T1 a
+
+nd MagneticResonance Elastographyin Predicting Li
+
+sionKathleen E. Cor hani2,3| Nabih Nakrour3 |Emily D adakone2,3 |Jessica . Dichtel2,6 | KarinL. ndT. Chung1,2|
+
+runBhan1,2,4| |1Gastroenterology Division, Liver Center, MassachusettsGeneralHospital, Boston, Ma ssachusetts, USA |2Departmentof Medici
+
+ne, HarvardMedicalSchool,Boston, Massachusetts, USA |3RadiologyDepartment,MassachusettsGeneralHospital, Boston, Massachusetts, USA | 4D
+
+epartment of Medicine,Newton-­Wellesley Hospital,Newto n, Massachusetts, USA |5Department ofMedicine,Tufts UniversitySchoolof Medicine
+
+, Bos ton,Massachusetts,USA |6NeuroendocrinologyDepartment, MassachusettsGeneral Hospital,
+
+risinghani@mgh.harvard.edu) Received:24 April 2025 | Revised: 23 June 20
+
+pecific fundingforthis work. Keywords: chronic liver disease | noninvasive tests| patientmanage
+
+rognostic | real-­worldABSTRACT Background: Clinicalguidelinesemphasise identifyingpatientsat risk of chronic liver dis
+
+ease progression. To avoid biopsy drawbacks, noninvasive imagingtests (NITs)havebecome part of standard-­of-­care. Weassessed
+
+thereal-­worldclinical profile,referral trends,anduseof magneticresonance imaging (MRI)-­basedtests, multiparame
+
+tric MRI (mpMRI) and magnetic reso-nance elastography (MRE), as part
+
+e forinclusionirrespective of liveraetiology or referral pathway.Liverfibrosis wasassessed usingMRE anddisease severit
+
+y using mpMRI(disease activity [iron-correctedT1, cT1],liverfat content [LFC] and iron). T-­tests were used for groupcompari
+
+cteristic (AUC) for diagnostic accuracy. Results: Over 18months, 256patients(53 years, 51%female, 48%withBMI> 30 kg/m2)
+
+were referred forliverimaging. The ma-jority (66%) hadsteatotic liverdisease (SLD). Of those with lowMRE(73%) andlowFIB-
+
+­4 (42%), 36% had elevatedcT1(> 875 ms). Thosewith MRE >5 kPahad cT1 > 875ms.Duringfollow-­up, thosewith lowMRE (
+
+<3.14kPa)but elevated cT1 (> 800 ms)hiad significant diseaseworsening(HR: 3.1,p 0.0035) comparedtoallothers. In th
+
+e SLDgroup, cT1 (AUC: 0.71) outperformedLFC(AUC: 0.64) and MRE
+
+(AUC: 0.53)in predictingdisease progression. Conclusion: Regardlessof aetiology,patients withlowfibrosis risk (MRE)but high di
+
+sease activity (cT1)face a three-­times higherrisk ofprogression.Integratingboth biomarkers into standard care, espec
+
+allyfor SLD,ca ingpatientsat riskfor advanced liver fibrosisdue to the he
+
+D)hasoneof the mostrapidlyincreasingincidences and This is an openaccessarticle under thetermsof theCreativeCommonsAttribution License, which
+
+s). Liver International published by ernatio
+
+JohnWiley& SonsLtd. Liver Int

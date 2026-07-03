@@ -1,0 +1,24 @@
+[Section-header] ternationalJo 0https://doi.org/10.10 ORIGINALPAPER
+
+[Section-header] o SpringerNature B.V. 2024Leftatrialandventricularlongitudina l strain by cardiacmagnetic resonance featuretracking improve s prognostic stratification ofpatients withST-segment
+
+[Text] elevationmyocardialinfarction MinZhang1 · ZhiLi1 ·YiwenWang1 · LeiChen1·Yanfei Ren1· YixuanWu1etal.[full author d
+
+[Key-Value Region] t atrium strain Received: 30November 2023/ Accepted: 22June2024/Publ
+
+[Text] rain· Lef
+
+[Text] ishedonline: 10July2024© TheAuthor(s),under exclusivelicence t
+
+[Section-header] rk.Abst
+
+[Text] ractWe aimed toinvestigate thepredictive value ofleft atrium(LA)andleftventricle(LV)longitudinalstrain derived by C MR-FTearlyafter ST-segmentelevationmyocardial infarction(STEMI) treated withprimarypercutaneous coronary intervention( pPCI).Patients with STEMI who received pPCI andcompletedCMRwithinthefollowing week were enrolled.LAand LV longi tudinal strain parameterswerederived from cine CMR by FT;conventional CMRindexeswerealso performed. Theprimary endpoint wasthe occurrenceofmajorcardiovascular adverse events (MACE),defined asacompositeofdeath,reinfarction,and congestive heart failure (HF).276participants (median age,57years,IQR,48–66years; 85%men) were included inthisstu dy. CMRwas usually completed on the5 (IQR,4–7) daysafter pPCI. Duringa median follow-upof 16 months, MACEoccurred i n 35(12.7%)participants. Multivariable Cox regression analysis showed thatLAconduitstrain (HR 0.91, 95%CI: 0.84, 0.98, p=0.013) andLVgloballongitudinalstrain(HR 1.17, 95%CI:1.03,1.34, p= 0.016) remained independently associatedw ithMACE. Partici- pants withimpairedLAconduit strain(≤ 12.8%)andLVglobal longitudinal strain(> -13.1%) had a highe r risk of MACEthan those withpreserved.Longitudinalstrain of LA and LV couldprovideindependentprognosticinformatio n in STEMI patients, and comprehensiveassessment ofLeft atrialandventricularlongitudinalstrain significantly i
+
+[Section-header] mproved the progno
+
+[Text] is. Graphical abstract ￼ Keywords ST-segment elevation myocardial infarction · Cardiac magnetic resonance · Longitudinal st
+
+[Text] -z Min Zhang andZhiLi contributed equallytothiswo
+
+[Picture] eta
+

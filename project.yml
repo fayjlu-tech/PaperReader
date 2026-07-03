@@ -1,0 +1,47 @@
+name: PaperReader
+options:
+  bundleIdPrefix: com.heo
+  deploymentTarget:
+    iOS: "17.0"
+
+settings:
+  base:
+    SDKROOT: iphoneos
+    DEVELOPMENT_TEAM: 3TT2U862VL
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"
+
+targets:
+  PaperReader:
+    type: application
+    platform: iOS
+    sources:
+      - path: PaperReader
+    info:
+      path: PaperReader/Info.plist
+      properties:
+        CFBundleDisplayName: 论文速读
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportsDocumentBrowser: false
+    entitlements:
+      path: PaperReader/PaperReader.entitlements
+      properties:
+        com.apple.developer.applesignin:
+          - Default
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.heo.PaperReader
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "1.0.0"
+
+schemes:
+  PaperReader:
+    build:
+      targets:
+        PaperReader: all
+    archive:
+      config: Release

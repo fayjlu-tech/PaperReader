@@ -1,0 +1,21 @@
+JACC: CARDIOVASCULAR IMAGING R VOL.- ,NO.- ,20 ª2018 BY THE AMERICAN COLLEGE OF CARDIOLOGY FOUNDATION 18 ISSN 1936-878X/$36 PUBLISHED BY ELSEVIE .00 https://doi.org/10.1016/j.jcmg.2017.10
+
+.024 Feature-Tracking GlobalLongitu
+
+dinal Strain Predicts Death in a Multi
+
+centerPopulationofPatients withIsche
+
+micand NonischemicDilated Cardio
+
+myopathyIncrementalto EjectionFra
+
+ction andLate Gadolinium E
+
+nhancement SimoneRomano, MD,a,bRobert M.Judd, PHD,cRaymondJ. Kim,MD,cHanW.Kim, MD,cIgor Klem,MD,cJohnF.Heitner,MD,d DipanJ.Shah, MD,e JenniferJue, MD,aBrent E.White,MD,aRaksha In dorkar, MD,a ChetanShenoy, MD,c AfshinFarzaneh-
+
+Far, MD,
+
+PHDa ABSTRACT OBJECTIVESThe aim of this study was toevaluate the prognostic value ofcardiac magnetic resonance(CMR) feature-tracking–derivedgloballongitudinal strain (GLS)in a large multicenter population of patients w ithischemic andnonischemic dilate d cardiomyopathy.BACKGROUNDDirect assessmentofmyocardialber deformation with GLSusing echocardiogra phy or CMR feature trackinghasshown promise inproviding prognostic information incremental toejectionfraction (E F) in single-center studies. Given thegrowing use of CMR forassessing persons with left ventricular (LV) dysfunction, we hypothesized thatfeature-tracking–derived GLS may provideindependent prognosticinformation in a multicenter p opulation of patientswith ischemic and nonischemic d ilated cardiomyopathy.METHODSConsecutivepatients at4 U.S. medicalcentersundergoing CMR withEF <50% and ischemic or nonischemic dilatedcardiomyopathy were included in this study. Feature-tracking GLS was calculatedfrom 3 long-axis cine-views.Theprimary endpoint was all-cause death. Coxproportionalhazards regression modelin g wasused to examine the association betweenGLS and death.Incremental prognostic valueof GLS was assessed innestedmodels. RESULTS Ofthe 1,012 patientsin thisstudy,133 diedduring medianfollow-upof4.4years . ByKaplan-Meier analysis, the risk of death increased signi cantly withworsening GLS tertiles (log-rankp <0.000 1).Each 1% worsening in GLS wasassociatedwith an 89.1%increased riskofdeathafteradjustment for clinicaland imag ing riskfactorsincluding EF and lategadoliniumenhancement(LGE) (hazardratio [HR]:1.891per %; p<0.001). Additionof GLSin this model resulted in signicant improvementin the C-statistic (0.628 to 0.867; p < 0.0001). Continuousnetreclassication improvement(NRI) was 1.148(95% condence interval: 0.996 to 1.318). GLS was ind ependently associated with death afteradjustment forclinicaland imaging risk factors (including EF and lategadolin iumenhancement)in both ischemic (HR: 1.942per %; p<0.001) and nonischemicdilated cardiomyopathysubgr oups (HR: 2.101per %; p < 0.001). CONCLUSIONSCMR feature-tracking–derivedGLSisa powerfulindependent predictor of mortality in a multicenter pop-ulation ofpatients with ischemic ornonischemicdilated cardiomyopathy, incrementalto commonclinical and CMRrisk factors including EFand LGE.(JAm Coll Cardiol Img 2018;-:-–-)©2018 by the Ameri
+
+can Collegeof Cardiology Foundation. From the aDivisionof Cardiology,Departmentof Medicine,University of Illinoisat Chic ago, Chicago, Illinois;bDepartment ofMedicine,University of Verona, Verona, Italy;cDivision of Cardiology, Departmen t of Medicine,Duke University, Durham, North Carolina; dDepartmentofCardiology, New York Methodist Hospital, NewY ork, New York; andtheeHoustonMethodistDeBakey Heart&Vascular Center,Houston, Texas. Dr. R.J. Kim was fund edin partbyan NIH grant (RO1-HL64726). Dr. Shenoywas funded by anNIHgrant (K23HL132011-01).Drs. R.J. Kim andJudd are inventors of a U.S. patent ondelayed- enhancement MRIowned by Northwestern University. All otherauthorsha vereportedthat they have no relationshipsrelevan t to the contents ofthispapertodisclose. Manuscript received July14,2017;revised manuscript receive

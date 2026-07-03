@@ -1,0 +1,87 @@
+PrognosticUtilityofLeftAtrialStrainFromMRIFeature
+
+:A MulticenterStu
+
+dyFai Wang Fong, MBBS1, Subin Hwang,
+
+ll, MBBS13 , RaadH. Mohiaddin, MD,
+
+Ng,BMBS1,15 Cardiothoracic
+
+ginalRe
+
+dcadiomyopa- thy, ­feature tracking,le
+
+rain,­multicenter Sub mitted: Oct 5, 2023Revision req uested: Oct 27, 2023 Revision r eceived:Dec 13,2023 Accepted:Jan 21, 2024First publis hed online:Feb7,2024 Version
+
+of record:Apr 24,2024 Supplementalcont
+
+vailablefor thisarticle.M. Y.Ng receives speakers fees fromBoerhinger Ing elheimandCircle Cardiovas-cularI maging.Theremaining authors declare that there arenoother disclosuresrelevan t to the
+
+upported byresearchfunding fromSiemen s Healthineers (D.J. Pennell)and educat ionalgrants from CircleCardiovas- cular Imaging, Bayer, GE Healthcare, Ter
+
+erys, and Lode (M. Y. Ng).Fongetal.Prognostic Si gnificance of Left Atr
+
+LASanalysis providesincremental prognosticinfor- mationin patients withDCM. ARRSis accredited bythe Accredita tion Council for Continuing Medical Education (ACCME) toprovidecontinuing medical educationacti sedCME activityfora max- imumof 1.00AMA PRA Category1
+
+aimonlythecreditcommensurate withtheextentofthe
+
+irparticipation inthe acti
+
+redit”linkto access the CME act ivity.doi.org/10.2214/AJR.23.3
+
+BBMS1, YueyiXu, MBBS1, WangHei AnselmHui, MBChB2, KwanHoGordon Leung, BEn
+
+PhD13, AndrewT.Yan, MD14,Ming-Yen
+
+Imaging · Ori
+
+CardiothorcicImagigOriginalResearch BCKROUND.MI-baedprogostic e on a n t a y a ( i u
+
+lar global longitudinal strain (LVGLS). Ear- lydataindicate thatFT-derived left atrial strain(LAS)parameters, including reservoir, conduit, and booster,ma y alsohave prognosticrolesinsuch patients.OBJECTIVE.The purposeofourstud y was toevaluate theprognosticutility ofLASparameters, derived from MRI FT, i npatientswith ischemicornonischemic DCM, in- cludingin comparison with the traditional parameters ofLGE and LVGLS.METHODS.This retrospe ctivestudy included 811patients withischemicor ­nonischemicDCM (median age, 60 years; 640 men, 171 women) who underwentcardi-acMRI at anyoffive centers.
+
+ne images. LGE percentage was quantified. Patients wereassessedforacompositeoutc ome of all-cause mortality or heart failurehospitaliza- tion. Multivariable Cox regres sion analysesincluding demographic characteristics, car- diovascular riskfactors, me dicaions used an t , da wide rangeof cardiacMRIparameters were performed. Kap lan-Mei nalyss ith er a e w log-ranktestswere alsoperformed. RESULTS. Atotalof 419 patientsexperienced thecomposite outcome. Patients who did, versus those w ho didnot, experience the composite outcome hadlarger LVGLS(–6.7% vs –8.3%, respectively;
+
+% vs 8.0%, p < .001), and LAS booster (8.1% vs 10.3%,p< .001) butno significantdiffere nce in LGE (10.1% vs 11.3%, p = .51).In multivariable Cox regres- sion analyses, significantindependent predictorsof the compositeoutcomeincludedLASreservoir (HR= 0 .96, p<.001)and LASconduit (HR= 0.91,p<.001).LAS booster and LGEwerenot s ignificantindependent predictors inthe models. LVGLS was a significantindependent predictoronly in a model that initially includedLAS boosterbut not the otherLAS p arameters. In Kaplan-Meieranalysis,all three LASparam eters weresignifi-cantly associatedwiththe compositeoutcome (p< .001). CONC LUSION. In this multicenter study,LAS reservoirand LAS conduitweresignif-ican
+
+greater prognostic utility thanthecurrentlyappliedmarkersof LVGLSand LGE.
+
+0357AJR 2024; 222:e2330357ISSN-L 0361-803X/24/2224–e2330357©AmericanRoentgen Ra y Society Dilated cardiomyopathy(DCM)is characterizedbyimpairedsystolic function and lef t vn tdisease. DCMisassociatedwitha poorprognosisin comparisonwith othercardiomyopat t riskofmajor adversecardiovascularevents (MACE)would helpguide management of su chpatients.Historically,investigation of prognostic MRI markersin patients with DCMhasfocusedprimarilyontwo parameters:lategadolinium enhancement (LGE)and feature
+
+T entails postpro-cessing ofcommonly acquired cine imagesand doesnotextendMRIexa mination times. FT-derivedLVstrain parametershave shown prognostic an
+
+TrackinginIschemic and Nonischemic Dilated Cardiomyopathy
+
+g1,LuLin,MD1,3,Shui Yan Ho,BSc1, Hok ShingTang,MBBS1, ChiTingKwan,MBBS1, Pan Pan Ng,MBBS4,Jojo Siu HanHai,M
+
+BBS5, Fung Yu James Kwok,MBBS1, Ho Fung Sze,MBBS1, Ambrose Ho Tung Fong, BSc, MPH1, EricYuk Fai Wan, MSc
+
+, PhD6 , YeeTakAlta Lai,MBBS7,8,Siu Ting Leung,MBBS9, HiuLam Chan,MBChB10,Wing Sze Carmen Chan
+
+,MBBS11 ,Stephen ChiWai Cheung, MBBS12, Chun YinJonanLee,MBChB4,Kai-Hang Yiu, MD, PhD5, DudleyJ. Penne
+
+search KeywordscardiacMRI, dila a n A G R s n
+
+te r valuati in ptietswith dilaed crdio-mopthy DCM)has hstorically sed m
+
+ft atrialst arkers oflate gadoliniumenhancement(LGE)andfeature tracking (FT)-derivedleft ventricu
+
+entis a FT-derived LAS parametersand LVGLS were measuredus-ingtwo-and four-chamber ci
+
+s p <.001)as well asasmallerLAS reservoir( .3%vs 9.3%, p< .001),LAS c di (4.7
+
+ubject matter ofthis article. S 13 1 on u t
+
+aRecon,Art t independent prognosticmarkersinpatients with ischemicornonischemicDCM,showing
+
+ial Strain in DCM CLINICALIMPACT. FT-derived
+
+v a ticular (LV dilttionthat isnt ttributabl to alvulr orcongenital ea
+
+itiesfor physicians. The ARRSdesign tes thisjournal-ba e r ) a a o a e v a h r
+
+Credit™.Physiciansshouldcl hies[1, 2].Prognostic markers thatidentifypatients with DCMwhoare at greates
+
+vity. Usethe“Claim C tracking(FT)-derived left ventricularglobal longitudinal strain (LVGLS) [3–9]. F
+
+ddiagnosticutilit invarious cardi

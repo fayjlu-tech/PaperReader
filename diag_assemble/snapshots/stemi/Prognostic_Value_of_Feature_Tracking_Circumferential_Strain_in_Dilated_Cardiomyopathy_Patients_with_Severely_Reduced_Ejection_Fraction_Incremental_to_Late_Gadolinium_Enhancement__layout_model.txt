@@ -1,0 +1,62 @@
+[Section-header] independentofEF[6, 7] al C 158 . Moreover,strain parameters, espCeucriraelnltyMgeldoibcalScienucrreen4t1(M1)e:d2i0c2a1l
+
+[Text] action Incrementalto Late Gadolinium Enha
+
+[Text] ure-T racki lated Cardiomyopathy Patients withSeverely ReducedEjectio
+
+[Section-header] heng-leiSHU1,2, JingWA eZHOU4 ,Tian-jing ZHANG5, Chuan-sheng Department ofRad
+
+[Section-header] nceme ZHENG1, logy,
+
+[Text] ge, HuazhongU toryof Molecular Imaging,Wuhan nstituteof Cardiology,Union Hospital,Tongji Medical College, HuazhongUnivers
+
+[Text] 2#1 Wuhan 4 30022,China 2HubeiProvince 430022, China 3Departmentof C ityof Scienceand Technolo
+
+[Text] s Healthineers,Shangh angz
+
+[Text] n 430022, China ai 201318 ,China 5
+
+[Text] 4MR Colla ChinaHuazh
+
+[Text] Philip
+
+[Text] of Science a gy 2021Summary: Myocardial fiber deformation measurementshave been report ated withadverseoutcomes inpatientswith acute heartfailure and those with my ction.However,few studieshaveaddressed the prognostic value of globalcircumf (GCS) in dilated cardiomyopathy (DCM) patients withseverely impairedsystoli is study aimedto evaluatetheprognosticvalueof cardiac magnetic resonan ved GCS in DCMpatientswith severely reduced ejection.Consecutive DCMpatien
+
+[Text] hou510055,
+
+[Text] ong
+
+[Text] edto
+
+[Text] erential s cfuncti
+
+[Text] ce (C ts with Swasc ty,hea sudden .27%) w ients. as com dverse ev linium
+
+[Text] reduced ejection fraction (EF <35%) who underwent CMR were included. GC d fromCMR cine images. The clinical endpoint was a composite ofall-cause mortali plantation, implantablecardioverter defibrillator(ICD) implantation and aborted death(SCD).Atotal of 129 patientswith ameanEFof15.33% (11.36%–22 luded. During a median follow-up of 518 days, endpoint events occurred in 50pat swithGCS≥ themedian (–5.17%)had significantly reducedevent-freesurvival ththose with GCS < the median (P<0.01).GCS was independentlyassociatedwith a ter adjustingforclinical andimagingrisk factors including extent oflategado ment (LGE)(P<0.05). Adding GCSinto themodel includingthe extent of LGEresulte
+
+[Text] improvements inthe C-statistic(from 0.706 to0.742; P<0.05) witha continuous ation improvement(NRI) of 29.71%.It was concludedthat GCSderivedfromCMR
+
+[Text] ful for riskstratificationin DCMpatients with severely reducedEF, which ywords: cardiacmagnet
+
+[Text] dolinium enhancement; dil atedcardiomyop athy (DCM)
+
+[Text] Dil rdiomyopathy characterized by le ) cavitaryenlargement andimpaire
+
+[Text] [1]. Itisassociated with si nd m lity due to pro cor
+
+[Text] orta en cardiacdeath
+
+[Text] .Ac ricula andNew YorkHeart A
+
+[Text] leftvent
+
+[Text] indicatorforpro Sheng-lei SH m #Correspo
+
+[Text] dcardiomyopathy common formofca ftventricular (LV ntricular function
+
+[Text] erter-defibrillator (ICD)therapyin DCMpatients[ 2] . However, the Danish Study to Assessthe Effi cacy ofICDs in Patients withNon-ischemicSystolic H eart Failureon Mortality(DANISH)trial resultsshowt
+
+[Text] icant morbidity a tfailureandsudd t guidelines, tion(LVEF)<35% class of≥Ⅱ is an lantable cardiov
+
+[Text] hatprophylacticICDimplantation does not reduce all-c ause mortalityin DCMpatients[3].Therefore, better facto rs are needed for riskstratification togui deindividualizedtreatmentplansandpa tient surveillance[4].Cardiac magnetic resonance (CMR) imaging has evolved intoa majortoolfor
+

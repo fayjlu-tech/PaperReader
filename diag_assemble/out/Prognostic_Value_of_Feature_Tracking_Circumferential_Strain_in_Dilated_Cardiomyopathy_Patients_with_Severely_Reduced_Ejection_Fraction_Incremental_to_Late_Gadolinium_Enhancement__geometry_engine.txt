@@ -1,0 +1,83 @@
+independentofEF[6, 7] al C
+
+eZHOU4 ,Tian-jing ZHANG5, Chuan-sheng logy, Wuhan 4 ityof Scienceand Technology, Wuha ai 201318, China 5Philips Healthcare,Guangz hou 510055,ChinaHuazhong University of Science a
+
+edto be associated withadverseoutcomes
+
+sudden cardiac death(SCD). Atotal ients.PatientswithGCS≥
+
+may increase erential strain; prognosis;
+
+dolinium enhancement; dilatedcardiomyopathy Dilatedcardiomyopathy (DCM) is a common formofca rdiomyopathy characterized by leftventricular (LV ) cavitaryenlargement andimpairedventricular function [1]. Itisassociated with significant morbidity a nd mortality due to progressiveheartfailureandsudd encardiacdeath.Accordingtocurrent guidelines, left ventricularejectionfraction(LVEF)<35% andNew YorkHeart Association(NYHA) class of≥Ⅱ is an indicatorforprophylactic implantable cardiov
+
+m #Corresponding author,E-mail: hqzcsxh@sina.c om *This projectwas supportedby theNationalNaturalScie
+
+urrent Medical
+
+inpatientswith acute heartfailure and those with my
+
+of 129 patientswith ameanEFof15.33% (11.36%–22
+
+themedian (–5.17%)had significantly reducedevent-freesurvival
+
+latega
+
+erter-defibrillator (ICD)therapyin DCMpatients[ 2] . However, the Danish Study to Assessthe Effi cacy ofICDs in Patients withNon-ischemicSystolic H eart Failureon Mortality(DANISH)trial resultsshowt hatprophylacticICDimplantation does not reduce all-c ause mortalityin DCMpatients[3].Therefore, better facto rs are needed for riskstratification togui deindividualizedtreatmentplansandpa tient surveillance[4].Cardiac magnetic resonance (CMR) imaging has evolved intoa majortoolfor the evaluation of DCM patients, providing accurate
+
+late gadoliniumenhancement (LGE)[5]. Particularl y,the presence and extent ofLGEare proved to b
+
+158 . Moreover,strain parameters, espCeucriraelnltyMgeldoibcalScience 41(1):2021
+
+48). Prognostic Value of Feature-Tracking CircumferentialStraininDi
+
+lated Cardiomyopathy Patients withSeverely ReducedEjectionFr
+
+action Incrementalto Late Gadolinium Enha
+
+ncement Sheng-leiSHU1,2, JingWANG1, 2, Cheng WANG3, Feng ZHU3,Yu-xiJIA1, 2, LanZHANG1,2, Xiao-yu
+
+ZHENG1, 2#1Department ofRadiology,Union Hospital,TongjiMedical College, HuazhongUniversityof ScienceandTechno
+
+30022,China 2HubeiProvinceKey Laboratoryof Molecular Imaging,Wuhan
+
+430022, China 3Departmentof Cardiology, Instituteof Cardiology,Union Hospital,Tongji Medical College, HuazhongUnivers
+
+n 430022, China 4MR Collaboration, Siemens Healthineers,Shangh
+
+nd Technology 2021Summary: Myocardial fiber deformation measurementshave been report
+
+ocardial infarction.However,few studieshaveaddressed the prognostic value of globalcircumf
+
+erential strain(GCS) in dilated cardiomyopathy (DCM) patients withseverely impairedsystoli
+
+cfunction. This study aimedto evaluatetheprognosticvalueof cardiac magnetic resonan
+
+ce (CMR)-derived GCS in DCMpatientswith severely reduced ejection.Consecutive DCMpatien
+
+ts with severely reduced ejection fraction (EF <35%) who underwent CMR were included. GC
+
+Swascalculated fromCMR cine images. The clinical endpoint was acomposite ofall-cause mortali
+
+ty,hearttransplantation, implantablecardioverter defibrillator(ICD) implantation and aborted
+
+.27%) wereincluded. During a median follow-up of 518 days, endpoint events occurredin 50pat
+
+as comparedwiththose with GCS < the median (P<0.01).GCS was independentlyassociatedwith a
+
+dverse eventsafter adjustingforclinical andimagingrisk factors including extent oflategado
+
+liniumenhancement (LGE)(P<0.05). Adding GCSinto themodel includingthe extent of LGEresulte
+
+din significant improvements inthe C-statistic(from 0.706 to0.742; P<0.05) with a continuous
+
+net reclassification improvement(NRI) of 29.71%.It was concludedthat GCSderivedfromCMR
+
+couldbeuseful forriskstratificationin DCMpatients with severely reducedEF,which
+
+common imaging risk factorsincludingLGE.Keywords: cardiacmagneticresonanceimaging; circumf
+
+She - e S measurement of EFand tissue chara eri ations w th
+
+ngli HU, E-mail:shuslwuhan@gmail.co ct z i
+
+nce Foundation of China (Nos. 81701653and 815703 e powerful predictorof adverse outcome of DCMpatients

@@ -1,0 +1,24 @@
+[Section-header] 19ORIGINAL RESEA
+
+[Section-header] RCH PrognosticImplications ofMitral Ann ular Plane SystolicExcursion in Patients withHypertensionand a Clinical Indicati onfor CardiacMagnetic Resonance
+
+[Section-header] Imaging A Multicent
+
+[Text] er Study Simone Romano, MD,a,bRobertM. Judd, PHD,cRaymond J.Kim,MD,cHan W.Kim, MD,c John F.Heit ner, MD,d Dipan J.Shah, MD,eRichard B.Devereux, MD,f Pablo Salazar, MD,aMichael Trybula, MD,aRichard C. Chia, MD,a KaleighEvans, MD,a Afshin Farzaneh-Fa
+
+[Section-header] r,MD, P
+
+[Text] HDa ABSTRACT OBJECTIVES Thisstudy soughtto evaluatethe prognostic value of cardiac magnetic resonance (CMR)-d erivedmitralannular planesystolic excursion(MAPSE)in a large multicenterpopulationof patients with
+
+[Text] hypertension. BACKGROUNDIn patientswithhypertension, cardiac abnormalitiesare powerful predictors of ad verse outcomes.Long-axis mitralannularmovement plays a fundamentalrole in cardiac mechanicsand isanearly marker for a number of pathological processes. Given the adverse consequences of cardiac involvement in hypertension, the authors hypothe-sized that lateral MAPSE may provide incremental prognostic information
+
+[Text] in these patients. METHODSConsecutivepatients with hypertensionanda clinicalindication for CMR at4U.S.m edical centerswere includedin this study(n¼ 1,735). LateralMAPSEwas measured in the4-chamber cine view.The primary endpoint was all-cause death. Cox proportional hazards regressionmodelingwas usedtoexamine theassoci ationbetween lateralMAPSE anddeath. The incremental prognostic value of lateral MAPSE was asse
+
+[Text] ssed in nested models.RESULTS Overa medianfollow-up period of5.1 years, 235 patients died.By Kaplan-Meier anal ysis, riskof deathwas signicantly higherin patients with alateralMAPSE < median (10 mm) (log-rank; p < 0. 0001). Lateral MAPSEwas associatedwith riskof death after adjustment for clinical and imagingrisk factors (hazardrat io [HR]: 1.402-per-milli- meterdecrease; p < 0.001).Addition of lateralMAPSEin this model resultedinsignicantimpr ovementin the C-statistic(0.735 to 0.815;p< 0.0001). Continuous netreclassi cationimprovement was 0.739(95 % con dence interval: 0.601 to 0.902).LateralMAPSEremained signi cantly associated withdeath even after adjustment forfeaturetracking global longitudinal strain (HR: 1.192-per-millimeterdecrease;p< 0.001). Lateral MAPSE was independently associatedwith deathamong the subgroups ofpatientswith preserved ejectionfraction(HR¼ 1.339; p < 0.001)and inthosewithout historyof myocardial inf
+
+[Text] arction(HR: 1.390;p < 0.001).CONCLUSIONS CMR-derived lateralMAPSEis apowerful,independent predict or ofmortality in patients with hypertension and aclinicalindicationfor CMR, incrementaltocommon cli nical and CMR riskfactors. Thesendings may suggest a rolefor CMR-derivedlateralMAPSE inidentifyinghypertensive patientsat highestrisk ofdeath. (J Am Coll CardiolImg2019;12:1769–79) ©2019 by the America
+
+[Text] nCollegeof CardiologyFoundation.From the aDepartmentof Medicine, Divisionof Cardiology, Universityof Illinois at Chicag o, Chicago, Illinois; bDepartment of Medicine, University ofVerona, Verona,Italy;cDepartment of Medicine,Division of Cardiology, Duke University,Durham,North Carolina; dDepartment of Cardiology,New York MethodistHospital,New Yor k, New York;eHouston MethodistDeBakey Heart and VascularCenter, Houston,Texas; and the fDivision of Cardiology, Weill CornellMedical College,New York,NewYork. Dr.Judd holds ownershipinterestin Heart Imaging Technologies. Dr.Kimisco-f ounder ofHeartIT.All the otherauthors havereportedthat they haveno relationships relevant t
+
+[Text] o the contents of this paper to disclose. Manuscriptreceived August13, 2018;revised manuscript received Sep
+

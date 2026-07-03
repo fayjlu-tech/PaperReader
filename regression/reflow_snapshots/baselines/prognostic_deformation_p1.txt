@@ -1,0 +1,19 @@
+# Reflow snapshot
+# id: prognostic_deformation_p1
+# pdf: Prognostic_value_of_myocardial_deformation_imaging_by_cardiac_magnetic_resonance_feature_tracking_in_patients_with_a_first_ST_segment_elevation_myocardial_infarction.pdf
+# page: 1
+# purpose: Known-good representative title page/control from handoff
+# block_count: 6
+
+--- block 0 [P] ---
+Accepted Manuscript
+--- block 1 [P] ---
+Prognostic value of myocardial deformation imaging by cardia c magnetic resonance feature-tracking in patients with a first S T- segment elevation myocardial infarct
+--- block 2 [P] ---
+ion Gaetano Nucifora, Daniele Muser, Chiara Tioni, Ranjit S hah, Joseph B. Selvana
+--- block 3 [P] ---
+yaga PII: S0167-5273(18)3 11094 DOI: doi:10.1016/j.ijcard.2018 .05.082 Reference: IJ CA 26495 To a ppear in: Received date: 17 Feb ruary 2018 Revised date: 26 April 2018 Accepted date:
+--- block 4 [P] ---
+22 May 2018 Please cite this article as: Gaetano Nucifora, Daniele Muser, Chiara Tioni, Ranjit Shah, Joseph B. Selvanayagam , Prognostic value of myocardial deformation imag ing by cardiac magnetic resonance feature-tracking in patients with a first ST-se gment elevation myocardial infarction. (2017), doi:10.1016/j.ij
+--- block 5 [P] ---
+card.2018.05.082 This is a PDF file of an unedited manuscript that has been accepted fo r publication. As a service to our customers we are providing this early version of t he manuscript. The manuscript will undergo copyediting, typesetting, and review of the res ulting proof before it is published in its final form. Please note that during the productio n process errors may be discovered which could affect the content, and all legal disclaim ers that apply t

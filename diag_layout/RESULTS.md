@@ -292,3 +292,21 @@ diag_assemble/snapshot.sh record   # 只在人工确认某次 diff 是有意改�
 - iOS generic device build 通过。
 
 **仍存的检测/提取层长尾（本轮不碰，已多轮定性）**：亚行 y-分带泄漏导致的字符/词错位（如 `long)ier`）；行尾连字符未去连字符；几何 fallback 的 `paragraphBlocks` 跨行硬空格。
+
+## 第十二轮：几何 fallback 行尾连字符安全去连字符（2026-07-04）
+
+承第十一轮结尾列出的长尾之一：几何 fallback 路径（`paragraphBlocks`/`fallbackReflowFromPageString`，CLI/harness 走的正是这条路径，因为构建环境 `.mlmodelc` 不可用）用 `lines.joined(separator: " ")` 拼段落，行尾若因排版换行被截断（如 `high-` 换行后接 `risk`），会被拼成带多余空格的 `high- risk`，而不是 `high-risk`。
+
+**语料扫描**：`diag_parajoin`（新诊断工具，只读）对全语料跑 `PDFReflowEngine.reflow()`，用正则 `([A-Za-z]{2,})([-–]) ([a-z]{2,})` 抓"连字符+空格"模式，命中 707 处，但逐条人工过滤后**真正属于换行拼接边界的只有 30 处**——其余都是原文本内正常的连字符用法（如 `age- and sex-matched` 里的 `age-` 后接真实空格，不是换行产物），必须原样保留。
+
+**修复**：`joinWrappedLines` 辅助函数（放在 `paragraphBlocks` 前）替换全部 5 处 `.joined(separator: " ")` 拼段落调用点。只做**去连字符两种安全操作里的一半**：若上一行以连字符结尾，只删除拼接处那个多余的空格，**连字符本身永远保留**（不猜测是复合词`high-risk`还是软换行`treat-ment`该合并成`treatment`——猜错了才是真正的破坏性风险；只删空格不可能损坏任何单词）。加了 `and/or/nor` 悬挂连词护栏：若连字符后紧跟这三个词之一（如软换行产生的 `-\nand`），视为真实空格，不删除，防止误连成 `-and`。
+
+**验证**：
+- 30 处真实换行边界中约一半是复合词（`high-risk`、`two-tailed`、`end-diastolic`、`CMR-derived`，连字符保留符合预期）、约一半是软换行（`treat-ment` 等空格被去除，紧凑但连字符仍在——这是本轮承诺的"安全一半"，不做真正的连字符消除）；`and/or/nor` 护栏验证 0 处误粘连。
+- **多重集证明**：非空白字符多重集改动前后**完全一致**——本轮改动只删空格（空白字符），不增不减任何非空白字符，provably lossless。
+- 新增 golden case `cmr_ft_wraphyphen_p2`（`regression/reflow_snapshots/cases.tsv`）专门覆盖这类密集换行连字符页面。
+- **两 golden harness**：`regression/reflow_snapshots` **6/6**（含新 case）、`diag_assemble` **24/24** 全绿——后者不经过几何 fallback 路径，快照零变化。
+- iOS generic device build 通过。
+- 已与第十一轮（装配层短-run 折叠护栏）合并：两轮改动分属不同代码路径（几何 fallback vs LM 装配），互不冲突，`git merge --no-ff` 无冲突。
+
+**仍存的长尾（本轮不碰）**：连字符本身的消歧义合并（`treat-ment`→`treatment`）——需要词典或更强的启发式判断是否为真实复合词，误判有破坏单词的风险，留待后续评估是否值得做；narrow 三栏页面的递归拆分；abstract 误落入 Footnote 区（②-1，与第十一轮同一文件，未做，因当时并行编辑冲突风险已避让，现可评估是否补做）。

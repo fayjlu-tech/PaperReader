@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PaperReader 管理后台</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #f0f2f5;
+    --surface: #fff;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+    --success: #16a34a;
+    --warn: #d97706;
+    --border: #e5e7eb;
+    --text: #111827;
+    --text-muted: #6b7280;
+    --radius: 8px;
+  }
+
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+         background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.5; }
+
+  /* ── Login ── */
+  #login-overlay { position: fixed; inset: 0; background: var(--bg);
+    display: flex; align-items: center; justify-content: center; z-index: 999; }
+  #login-overlay.hidden { display: none; }
+  .login-card { background: var(--surface); border-radius: 12px; padding: 40px;
+    box-shadow: 0 4px 24px rgba(0,0,0,.08); width: 360px; text-align: center; }
+  .login-card h1 { font-size: 20px; margin-bottom: 8px; }
+  .login-card p { color: var(--text-muted); margin-bottom: 24px; font-size: 13px; }
+  .login-card input { width: 100%; padding: 10px 14px; border: 1px solid var(--border);
+    border-radius: var(--radius); font-size: 14px; margin-bottom: 12px; }
+  .login-card button { width: 100%; padding: 10px; background: var(--primary);
+    color: #fff; border: none; border-radius: var(--radius); cursor: pointer;
+    font-size: 14px; font-weight: 500; }
+  .login-card button:hover { background: var(--primary-hover); }
+  .login-error { color: var(--danger); font-size: 13px; margin-top: 8px; min-height: 18px; }
+
+  /* ── App shell ── */
+  #app { display: none; }
+  #app.visible { display: block; }
+
+  .topbar { background: var(--surface); border-bottom: 1px solid var(--border);
+    padding: 0 24px; height: 56px; display: flex; align-items: center;
+    justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+  .topbar-brand { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .topbar-brand span { background: var(--primary); color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 12px; }
+  .topbar-actions { display: flex; gap: 12px; align-items: center; }
+  .topbar-actions .badge { background: var(--success); color: #fff; font-size: 11px;
+    padding: 2px 8px; border-radius: 99px; }
+
+  /* ── Nav tabs ── */
+  .nav { background: var(--surface); border-bottom: 1px solid var(--border);
+    padding: 0 24px; display: flex; gap: 0; }
+  .nav button { padding: 12px 18px; background: none; border: none; cursor: pointer;
+    font-size: 14px; color: var(--text-muted); border-bottom: 2px solid transparent;
+    margin-bottom: -1px; transition: color .15s, border-color .15s; }
+  .nav button:hover { color: var(--text); }
+  .nav button.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 500; }
+
+  /* ── Page layout ── */
+  .page { padding: 24px; max-width: 1200px; margin: 0 auto; }
+  .section { display: none; }
+  .section.active { display: block; }
+
+  h2 { font-size: 18px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  h2 .count { background: var(--primary); color: #fff; font-size: 12px; padding: 1px 8px; border-radius: 99px; }
+
+  /* ── Cards / Stats row ── */
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .stat-card { background: var(--surface); border-radius: var(--radius); padding: 16px;
+    border: 1px solid var(--border); }
+  .stat-card .label { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+  .stat-card .value { font-size: 28px; font-weight: 700; color: var(--text); }
+  .stat-card .sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+  /* ── Tables ── */
+  table { width: 100%; border-collapse: collapse; background: var(--surface);
+    border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); }
+  th { background: #f9fafb; text-align: left; padding: 10px 14px; font-size: 12px;
+    font-weight: 600; color: var(--text-muted); border-bottom: 1px solid var(--border); }
+  td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #f9fafb; }
+  .mono { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 12px; }
+
+  .status-badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px;
+    border-radius: 99px; font-size: 12px; font-weight: 500; }
+  .status-badge.active { background: #dcfce7; color: var(--success); }
+  .status-badge.inactive { background: #fee2e2; color: var(--danger); }
+
+  /* ── Buttons ── */
+  .btn { padding: 6px 14px; border-radius: var(--radius); border: none; cursor: pointer;
+    font-size: 13px; font-weight: 500; transition: background .15s, opacity .15s; }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-danger:hover:not(:disabled) { background: var(--danger-hover); }
+  .btn-ghost { background: transparent; color: var(--text-muted); border: 1px solid var(--border); }
+  .btn-ghost:hover:not(:disabled) { background: #f3f4f6; }
+  .btn-sm { padding: 4px 10px; font-size: 12px; }
+
+  /* ── Modal ── */
+  #modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 200;
+    display: none; align-items: center; justify-content: center; }
+  #modal-overlay.open { display: flex; }
+  .modal { background: var(--surface); border-radius: 12px; padding: 28px; width: 480px;
+    max-width: 95vw; max-height: 90vh; overflow-y: auto; }
+  .modal h3 { font-size: 16px; margin-bottom: 20px; }
+  .modal-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 20px; }
+
+  /* ── Form ── */
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .form-group { display: flex; flex-direction: column; gap: 4px; }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-group label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+  .form-group input, .form-group select { padding: 8px 10px; border: 1px solid var(--border);
+    border-radius: var(--radius); font-size: 13px; }
+  .form-group input:focus, .form-group select:focus { outline: none; border-color: var(--primary); }
+  .form-group .hint { font-size: 11px; color: var(--text-muted); }
+
+  /* ── Key health bar ── */
+  .quota-bar { width: 80px; height: 6px; background: #e5e7eb; border-radius: 3px; overflow: hidden; }
+  .quota-bar .fill { height: 100%; background: var(--primary); border-radius: 3px; transition: width .3s; }
+  .quota-bar .fill.warn { background: var(--warn); }
+  .quota-bar .fill.full { background: var(--danger); }
+
+  /* ── Toast ── */
+  #toast { position: fixed; bottom: 24px; right: 24px; z-index: 999;
+    background: #1f2937; color: #fff; padding: 10px 16px; border-radius: var(--radius);
+    font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  #toast.show { opacity: 1; }
+  #toast.error { background: var(--danger); }
+
+  /* ── Section headers ── */
+  .section-header { display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 16px; }
+  .section-header h2 { margin-bottom: 0; }
+
+  /* ── Refresh button ── */
+  .refresh-btn { background: none; border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 6px 10px; cursor: pointer; font-size: 12px; color: var(--text-muted); }
+  .refresh-btn:hover { background: #f3f4f6; }
+
+  /* ── Trial indicator ── */
+  .trial-count { font-variant-numeric: tabular-nums; }
+
+  /* ── Pagination ── */
+  .table-wrap { overflow-x: auto; border-radius: var(--radius); }
+</style>
+</head>
+<body>
+
+<!-- Login -->
+<div id="login-overlay">
+  <div class="login-card">
+    <h1>🔐 PaperReader 管理后台</h1>
+    <p>请输入管理 Token</p>
+    <input type="password" id="token-input" placeholder="Admin Token" autofocus>
+    <button onclick="doLogin()">进入后台</button>
+    <div class="login-error" id="login-error"></div>
+  </div>
+</div>
+
+<!-- App -->
+<div id="app">
+  <div class="topbar">
+    <div class="topbar-brand">📄 PaperReader <span>管理后台</span></div>
+    <div class="topbar-actions">
+      <span class="badge" id="online-indicator">● 在线</span>
+      <button class="btn btn-ghost btn-sm" onclick="logout()">退出</button>
+    </div>
+  </div>
+
+  <div class="nav">
+    <button class="active" onclick="showSection('dashboard')">📊 数据概览</button>
+    <button onclick="showSection('apikeys')">🔑 API Keys</button>
+    <button onclick="showSection('usage')">📈 调用记录</button>
+    <button onclick="showSection('users')">👥 用户</button>
+    <button onclick="showSection('trial')">🎁 试用记录</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="section-dashboard" class="section page active">
+    <div class="section-header">
+      <h2>📊 数据概览 <span class="count" id="stat-total-calls">–</span></h2>
+      <button class="refresh-btn" onclick="loadDashboard()">🔄 刷新</button>
+    </div>
+
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-card">
+        <div class="label">今日调用</div>
+        <div class="value" id="s-today-calls">–</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">今日用户</div>
+        <div class="value" id="s-today-users">–</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">近 7 天调用</div>
+        <div class="value" id="s-week-calls">–</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">总 Input Tokens</div>
+        <div class="value" id="s-input-tokens">–</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">总 Output Tokens</div>
+        <div class="value" id="s-output-tokens">–</div>
+      </div>
+    </div>
+
+    <div class="form-row" style="margin-bottom:16px; align-items:center;">
+      <div class="form-group" style="flex-direction:row; gap:8px; align-items:center;">
+        <label style="margin:0; white-space:nowrap;">统计周期</label>
+        <select id="stats-days" onchange="loadStats()">
+          <option value="7">最近 7 天</option>
+          <option value="14">最近 14 天</option>
+          <option value="30" selected>最近 30 天</option>
+        </select>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
+      <div>
+        <h2 style="font-size:14px;">📋 按操作类型</h2>
+        <div class="table-wrap">
+          <table id="table-by-action">
+            <thead><tr><th>操作</th><th>调用次数</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-size:14px;">🔑 按 Key 使用量</h2>
+        <div class="table-wrap">
+          <table id="table-by-key">
+            <thead><tr><th>Key 名称</th><th>调用次数</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="font-size:14px;">🏆 活跃用户 TOP 20</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>User ID</th><th>调用次数</th><th>操作</th></tr></thead>
+        <tbody id="table-top-users"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- API Keys -->
+  <div id="section-apikeys" class="section page">
+    <div class="section-header">
+      <h2>🔑 API Keys</h2>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-ghost btn-sm" onclick="resetDaily()">🔄 重置日配额</button>
+        <button class="btn btn-primary btn-sm" onclick="openKeyModal()">+ 添加 Key</button>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>状态</th><th>名称</th><th>Provider</th><th>Base URL</th><th>Model</th>
+            <th>今日使用 / 限额</th><th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="table-keys"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Usage Records -->
+  <div id="section-usage" class="section page">
+    <div class="section-header">
+      <h2>📈 调用记录</h2>
+    </div>
+    <p style="color:var(--text-muted); margin-bottom:12px; font-size:13px;">
+      详细调用记录存储在服务器 <code>paper_reader.db</code> 中，可通过 SQLite 客户端查看。
+      以下是最近 100 条记录摘要。
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时间</th><th>用户</th><th>操作</th><th>Key</th><th>错误</th></tr></thead>
+        <tbody id="table-usage"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Users -->
+  <div id="section-users" class="section page">
+    <div class="section-header">
+      <h2>👥 用户列表</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>User ID</th><th>注册时间</th><th>订阅状态</th><th>商品</th><th>到期时间</th><th>最近活跃</th></tr></thead>
+        <tbody id="table-users"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Trial -->
+  <div id="section-trial" class="section page">
+    <div class="section-header">
+      <h2>🎁 免费试用记录</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>用户</th><th>日期</th><th>使用次数</th></tr></thead>
+        <tbody id="table-trial"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modal-overlay">
+  <div class="modal">
+    <h3 id="modal-title">添加 / 编辑 API Key</h3>
+    <input type="hidden" id="key-id">
+    <div class="form-row">
+      <div class="form-group">
+        <label>名称 *</label>
+        <input id="key-name" placeholder="例如: DeepSeek V3">
+      </div>
+      <div class="form-group">
+        <label>Provider</label>
+        <select id="key-provider">
+          <option value="openai">OpenAI (codex/v1/responses)</option>
+          <option value="openai-chat">OpenAI Chat (标准 /v1/chat)</option>
+          <option value="anthropic">Anthropic (/v1/messages)</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group full">
+      <label>Base URL *</label>
+      <input id="key-base-url" placeholder="https://api.openai.com">
+    </div>
+    <div class="form-group full">
+      <label>API Key *</label>
+      <input id="key-api-key" placeholder="sk-..." type="password">
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Model</label>
+        <input id="key-model" placeholder="gpt-4o">
+      </div>
+      <div class="form-group">
+        <label>日限额</label>
+        <input id="key-daily-limit" type="number" value="100">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>优先级（数字越小越优先）</label>
+      <input id="key-sort-order" type="number" value="0">
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal()">取消</button>
+      <button class="btn btn-primary" onclick="saveKey()">保存</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const BASE = '/admin';
+
+// ── Auth ──────────────────────────────────────────────────────────────────────
+let token = localStorage.getItem('admin_token') || '';
+
+function doLogin() {
+  const t = document.getElementById('token-input').value;
+  if (!t) return;
+  token = t;
+  localStorage.setItem('admin_token', token);
+  checkToken();
+}
+
+function logout() {
+  localStorage.removeItem('admin_token');
+  location.reload();
+}
+
+async function checkToken() {
+  const r = await call('/today');
+  if (r && !r.error) {
+    document.getElementById('login-overlay').classList.add('hidden');
+    document.getElementById('app').classList.add('visible');
+    loadDashboard();
+    loadKeys();
+    loadUsers();
+    loadTrial();
+  } else {
+    localStorage.removeItem('admin_token');
+    token = '';
+    document.getElementById('login-error').textContent = 'Token 无效';
+  }
+}
+
+async function call(path, opts = {}) {
+  try {
+    const res = await fetch(BASE + path, {
+      ...opts,
+      headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', ...opts.headers }
+    });
+    if (res.status === 401 || res.status === 403) { showToast('认证失败', true); return null; }
+    return res.json();
+  } catch(e) { showToast('请求失败: ' + e.message, true); return null; }
+}
+
+// ── Navigation ────────────────────────────────────────────────────────────────
+function showSection(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById('section-' + name).classList.add('active');
+  document.querySelector(`.nav button[onclick="showSection('${name}')"]`).classList.add('active');
+}
+
+// ── Dashboard ─────────────────────────────────────────────────────────────────
+async function loadDashboard() {
+  const today = await call('/stats/today');
+  if (!today) return;
+
+  document.getElementById('s-today-calls').textContent =
+    today.calls.reduce((s, r) => s + r.calls, 0);
+  document.getElementById('s-today-users').textContent = today.unique_users;
+
+  const keys = today.keys || [];
+  document.getElementById('stat-total-calls').textContent =
+    today.calls.reduce((s, r) => s + r.calls, 0) + ' 次';
+
+  loadStats();
+}
+
+async function loadStats() {
+  const days = parseInt(document.getElementById('stats-days').value);
+  const stats = await call('/stats?days=' + days);
+  if (!stats) return;
+
+  document.getElementById('s-week-calls').textContent = stats.total_calls;
+  document.getElementById('s-input-tokens').textContent = fmtNum(stats.total_input_tokens);
+  document.getElementById('s-output-tokens').textContent = fmtNum(stats.total_output_tokens);
+
+  fillTable('table-by-action', stats.by_action, 'action_type', r => r.calls);
+  fillTable('table-by-key', stats.by_key, 'name', r => r.calls);
+
+  const tbody = document.getElementById('table-top-users');
+  tbody.innerHTML = stats.top_users.map(r => `<tr>
+    <td class="mono">${esc(r.user_id)}</td><td>${r.calls}</td><td>–</td>
+  </tr>`).join('');
+}
+
+function fillTable(id, rows, labelKey, valueFn) {
+  const tbody = document.getElementById(id).querySelector('tbody');
+  tbody.innerHTML = rows.length === 0
+    ? '<tr><td colspan="2" style="color:var(--text-muted)">暂无数据</td></tr>'
+    : rows.map(r => `<tr><td>${esc(r[labelKey])}</td><td>${valueFn(r)}</td></tr>`).join('');
+}
+
+// ── API Keys ─────────────────────────────────────────────────────────────────
+async function loadKeys() {
+  const keys = await call('/keys');
+  if (!keys) return;
+  renderKeys(keys);
+}
+
+function renderKeys(keys) {
+  const tbody = document.getElementById('table-keys');
+  if (!keys.length) {
+    tbody.innerHTML = '<tr><td colspan="7" style="color:var(--text-muted)">暂无 Key，点击上方添加</td></tr>';
+    return;
+  }
+  tbody.innerHTML = keys.map(k => {
+    const pct = k.daily_limit > 0 ? Math.round(k.daily_used / k.daily_limit * 100) : 0;
+    const barClass = pct >= 100 ? 'full' : pct >= 70 ? 'warn' : '';
+    return `<tr>
+      <td>
+        <span class="status-badge ${k.is_active ? 'active' : 'inactive'}">
+          ${k.is_active ? '● 启用' : '○ 停用'}
+        </span>
+      </td>
+      <td><b>${esc(k.name)}</b></td>
+      <td><code style="font-size:11px">${esc(k.provider)}</code></td>
+      <td class="mono" style="max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(k.base_url)}</td>
+      <td class="mono">${esc(k.model)}</td>
+      <td>
+        <span class="trial-count">${k.daily_used} / ${k.daily_limit}</span>
+        <div class="quota-bar"><div class="fill ${barClass}" style="width:${Math.min(pct,100)}%"></div></div>
+      </td>
+      <td>
+        <button class="btn btn-ghost btn-sm" onclick="toggleKey(${k.id})">${k.is_active ? '停用' : '启用'}</button>
+        <button class="btn btn-ghost btn-sm" onclick="openKeyModal(${k.id})">编辑</button>
+        <button class="btn btn-danger btn-sm" onclick="deleteKey(${k.id})">删除</button>
+      </td>
+    </tr>`;
+  }).join('');
+}
+
+function openKeyModal(id = null) {
+  document.getElementById('key-id').value = id || '';
+  document.getElementById('key-name').value = '';
+  document.getElementById('key-provider').value = 'openai';
+  document.getElementById('key-base-url').value = 'https://api.openai.com';
+  document.getElementById('key-api-key').value = '';
+  document.getElementById('key-model').value = 'gpt-4o';
+  document.getElementById('key-daily-limit').value = '100';
+  document.getElementById('key-sort-order').value = '0';
+  document.getElementById('modal-title').textContent = id ? '编辑 API Key' : '添加 API Key';
+  if (id) {
+    // Find existing key data
+    const keys = document.querySelectorAll('#table-keys tr');
+    // We'll fetch the full data instead
+    call('/keys').then(all => {
+      const k = all.find(x => x.id === id);
+      if (!k) return;
+      document.getElementById('key-name').value = k.name;
+      document.getElementById('key-provider').value = k.provider;
+      document.getElementById('key-base-url').value = k.base_url;
+      // Don't prefill API key for security
+      document.getElementById('key-model').value = k.model;
+      document.getElementById('key-daily-limit').value = k.daily_limit;
+      document.getElementById('key-sort-order').value = k.sort_order ?? 0;
+    });
+  }
+  document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() { document.getElementById('modal-overlay').classList.remove('open'); }
+
+async function saveKey() {
+  const id = document.getElementById('key-id').value;
+  const body = {
+    name: document.getElementById('key-name').value,
+    provider: document.getElementById('key-provider').value,
+    base_url: document.getElementById('key-base-url').value,
+    api_key: document.getElementById('key-api-key').value,
+    model: document.getElementById('key-model').value,
+    daily_limit: parseInt(document.getElementById('key-daily-limit').value) || 100,
+    sort_order: parseInt(document.getElementById('key-sort-order').value) || 0,
+  };
+  if (!body.name || !body.base_url) { showToast('名称和 Base URL 不能为空', true); return; }
+  // If editing and API key is blank, don't send it (keep existing)
+  const payload = { ...body };
+  if (id && !payload.api_key) delete payload.api_key;
+
+  const res = await call('/keys', {
+    method: 'POST',
+    body: JSON.stringify({ ...(id ? { id: parseInt(id) } : {}), ...payload }),
+  });
+  if (res) {
+    closeModal();
+    loadKeys();
+    showToast('保存成功');
+  }
+}
+
+async function toggleKey(id) {
+  await call(`/keys/${id}/toggle`, { method: 'POST' });
+  loadKeys();
+}
+
+async function deleteKey(id) {
+  if (!confirm('确定删除此 Key？此操作不可恢复。')) return;
+  await call(`/keys/${id}`, { method: 'DELETE' });
+  loadKeys();
+  showToast('已删除');
+}
+
+async function resetDaily() {
+  if (!confirm('确定重置所有 Key 的今日配额？')) return;
+  await call('/keys/reset-daily', { method: 'POST' });
+  loadKeys();
+  showToast('已重置');
+}
+
+// ── Users ────────────────────────────────────────────────────────────────────
+async function loadUsers() {
+  const users = await call('/users');
+  if (!users) return;
+  const tbody = document.getElementById('table-users');
+  tbody.innerHTML = users.map(u => `<tr>
+    <td class="mono">${esc(u.id)}</td>
+    <td>${fmt(u.created_at)}</td>
+    <td><span class="status-badge ${u.subscription_status === 'active' ? 'active' : 'inactive'}">${u.subscription_status}</span></td>
+    <td>${esc(u.subscription_product_id || '–')}</td>
+    <td>${fmt(u.subscription_expires_at)}</td>
+    <td>${fmt(u.last_seen)}</td>
+  </tr>`).join('');
+}
+
+// ── Trial ─────────────────────────────────────────────────────────────────────
+async function loadTrial() {
+  const rows = await call('/trial');
+  if (!rows) return;
+  const tbody = document.getElementById('table-trial');
+  tbody.innerHTML = rows.map(r => `<tr>
+    <td class="mono">${esc(r.user_id)}</td>
+    <td>${r.trial_date}</td>
+    <td><span class="trial-count">${r.used_count} / 3</span></td>
+  </tr>`).join('');
+}
+
+// ── Utils ─────────────────────────────────────────────────────────────────────
+function fmt(s) {
+  if (!s) return '–';
+  return s.replace('T', ' ').substring(0, 16);
+}
+
+function fmtNum(n) {
+  if (!n) return '0';
+  if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
+  if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+  return n;
+}
+
+function esc(s) {
+  if (s == null) return '';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function showToast(msg, isError = false) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = isError ? 'show error' : 'show';
+  setTimeout(() => t.className = '', 3000);
+}
+
+// ── Boot ──────────────────────────────────────────────────────────────────────
+if (token) checkToken();
+</script>
+</body>
+</html>

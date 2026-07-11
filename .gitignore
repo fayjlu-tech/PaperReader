@@ -31,11 +31,19 @@ xcuserdata/
 *.xcuserdatad/
 DerivedData/
 build/
+build_*/
 *.xcworkspace/xcuserdata/
 
 # ── Swift build products (diagnostic + regression harness binaries) ──
 .build/
 **/.build/
+
+# ── Xcode Cloud / CI builds ──
+ci_scripts/
+*.xcbuildlog
+*.xcbuildresult
+xcbuild/
+Logs/
 
 # ── Prototype render artifacts (regenerable via diag_layout/run_layout*.py;
 #    kept on disk, not tracked to keep the repo lean) ──

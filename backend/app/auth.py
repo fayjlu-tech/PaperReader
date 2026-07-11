@@ -18,13 +18,11 @@ if os.path.isdir(_APPLE_CERTS_DIR):
         with open(os.path.join(_APPLE_CERTS_DIR, fname), "rb") as f:
             _root_certificates.append(f.read())
 
-# SANDBOX during development/TestFlight; switch to Environment.PRODUCTION once
-# the app is live on the App Store (sandbox-signed transactions are rejected
-# by a verifier configured for PRODUCTION, and vice versa).
+# PRODUCTION for App Store releases; SANDBOX for development/TestFlight.
 _signed_data_verifier = SignedDataVerifier(
     root_certificates=_root_certificates,
     enable_online_checks=True,
-    environment=Environment.SANDBOX,
+    environment=Environment.PRODUCTION,
     bundle_id=config.APPLE_BUNDLE_ID,
 )
 

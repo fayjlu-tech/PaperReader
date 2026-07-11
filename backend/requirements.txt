@@ -5,3 +5,4 @@ python-multipart==0.0.20
 python-dotenv==1.0.1
 PyJWT[crypto]==2.10.1
 app-store-server-library==1.5.0
+xxhash>=3.5.0

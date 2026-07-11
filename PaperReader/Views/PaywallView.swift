@@ -15,9 +15,9 @@ struct PaywallView: View {
                     .foregroundStyle(.tint)
 
                 VStack(spacing: 8) {
-                    Text("订阅解锁 AI 功能")
+                    Text("AI 会员")
                         .font(.title2.bold())
-                    Text("摘要、翻译、向 AI 提问需要订阅会员。重排版阅读始终免费。")
+                    Text("解锁本地 AI 分析（摘要/翻译/问答/图表解读），模型在你的手机上运行，论文内容不出设备、次数不限。重排版阅读始终免费。")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
@@ -61,6 +61,8 @@ struct PaywallView: View {
                 Spacer()
                 Spacer()
             }
+            .frame(maxWidth: 480) // keeps the card from stretching edge-to-edge on iPad
+            .frame(maxWidth: .infinity)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Button("关闭") { dismiss() }

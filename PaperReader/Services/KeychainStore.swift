@@ -1,9 +1,8 @@
 import Foundation
 import Security
 
-/// Minimal Keychain wrapper, scoped to the session token only — the AI relay
-/// key already lives server-side (see PaperAIClient), this is the one new
-/// client-side secret introduced by adding Sign in with Apple.
+/// Minimal Keychain wrapper — stores the user's BYOK API key (the only
+/// client-side secret left now that the app has no accounts or backend).
 enum KeychainStore {
     private static let service = "com.heo.PaperReader.auth"
 

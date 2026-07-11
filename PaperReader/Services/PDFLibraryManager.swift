@@ -23,7 +23,7 @@ enum PDFLibraryManager {
             try? FileManager.default.removeItem(at: destURL)
             throw NSError(
                 domain: "PaperReader", code: 1,
-                userInfo: [NSLocalizedDescriptionKey: "无法解析这个 PDF 文件"]
+                userInfo: [NSLocalizedDescriptionKey: String(localized: "无法解析这个 PDF 文件")]
             )
         }
         let title = sourceURL.deletingPathExtension().lastPathComponent

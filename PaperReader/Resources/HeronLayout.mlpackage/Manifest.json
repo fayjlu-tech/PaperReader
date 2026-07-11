@@ -1,18 +1,3 @@
-{
-    "fileFormatVersion": "1.0.0",
-    "itemInfoEntries": {
-        "C6D5E0CD-F0EA-41E4-8E34-4FBE145CAC72": {
-            "author": "com.apple.CoreML",
-            "description": "CoreML Model Weights",
-            "name": "weights",
-            "path": "com.apple.CoreML/weights"
-        },
-        "FD380D16-22BC-4F34-B632-EBDAD59B75DF": {
-            "author": "com.apple.CoreML",
-            "description": "CoreML Model Specification",
-            "name": "model.mlmodel",
-            "path": "com.apple.CoreML/model.mlmodel"
-        }
-    },
-    "rootModelIdentifier": "FD380D16-22BC-4F34-B632-EBDAD59B75DF"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:653f11534ff789ccde12f69f727cecf69b8d9dc5410d368e93d8b86fec37e093
+size 617

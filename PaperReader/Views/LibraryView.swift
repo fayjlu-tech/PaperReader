@@ -28,7 +28,7 @@ struct LibraryView: View {
                                     Text(doc.title)
                                         .font(.headline)
                                         .lineLimit(2)
-                                    Text("\(doc.pageCount) 页 · 读到第 \(doc.lastReadPage + 1) 页")
+                                    Text(String(format: String(localized: "%d 页 · 读到第 %d 页"), doc.pageCount, doc.lastReadPage + 1))
                                         .font(.caption)
                                         .foregroundStyle(.secondary)
                                 }
@@ -117,6 +117,11 @@ struct LibraryView: View {
         for index in offsets {
             let doc = documents[index]
             try? FileManager.default.removeItem(at: doc.fileURL)
+            let fileName = doc.fileName
+            let orphanedExcerpts = try? modelContext.fetch(
+                FetchDescriptor<Excerpt>(predicate: #Predicate { $0.documentFileName == fileName })
+            )
+            orphanedExcerpts?.forEach { modelContext.delete($0) }
             modelContext.delete(doc)
         }
     }

@@ -1,19 +1,5 @@
 import StoreKit
 
-enum SubscriptionError: LocalizedError {
-    case notSignedIn
-    case backendRejected(Int)
-    case noEntitlement
-
-    var errorDescription: String? {
-        switch self {
-        case .notSignedIn: return "请先登录"
-        case .backendRejected(let code): return "订阅验证失败（状态码 \(code)）"
-        case .noEntitlement: return "没有找到有效的订阅记录"
-        }
-    }
-}
-
 @MainActor
 final class SubscriptionManager: ObservableObject {
     static let shared = SubscriptionManager()
@@ -46,7 +32,7 @@ final class SubscriptionManager: ObservableObject {
             let products = try await Product.products(for: [Self.monthlyProductID])
             product = products.first
         } catch {
-            errorMessage = "无法加载订阅商品：\(error.localizedDescription)"
+            errorMessage = String(format: String(localized: "无法加载订阅商品：%@"), error.localizedDescription)
         }
     }
 
@@ -54,9 +40,10 @@ final class SubscriptionManager: ObservableObject {
         errorMessage = nil
     }
 
-    /// Checks StoreKit's local entitlement cache and re-syncs subscription
-    /// status with the backend if one is found — call on launch so a
+    /// Checks StoreKit's local entitlement cache — call on launch so a
     /// previously-purchased subscription is recognized without re-purchasing.
+    /// Entirely on-device: the app has no backend to verify against, and
+    /// StoreKit 2's `VerificationResult` already covers signature checks.
     func refreshEntitlements() async {
         for await result in Transaction.currentEntitlements {
             await handle(result)
@@ -65,10 +52,6 @@ final class SubscriptionManager: ObservableObject {
 
     func purchase() async {
         guard let product else { return }
-        guard AuthManager.shared.isSignedIn else {
-            errorMessage = SubscriptionError.notSignedIn.localizedDescription
-            return
-        }
         isPurchasing = true
         defer { isPurchasing = false }
         do {
@@ -79,7 +62,7 @@ final class SubscriptionManager: ObservableObject {
             case .userCancelled:
                 break
             case .pending:
-                errorMessage = "购买待处理（可能需要家长同意），完成后会自动生效"
+                errorMessage = String(localized: "购买待处理（可能需要家长同意），完成后会自动生效")
             @unknown default:
                 break
             }
@@ -93,45 +76,27 @@ final class SubscriptionManager: ObservableObject {
             try await AppStore.sync()
             await refreshEntitlements()
         } catch {
-            errorMessage = "恢复购买失败：\(error.localizedDescription)"
+            errorMessage = String(format: String(localized: "恢复购买失败：%@"), error.localizedDescription)
         }
     }
 
     private func handle(_ verification: VerificationResult<Transaction>) async {
         guard case .verified(let transaction) = verification else {
-            // StoreKit itself couldn't verify this transaction locally — don't
-            // even bother sending it to the backend.
+            // StoreKit couldn't verify this transaction's signature — ignore it.
             return
         }
-        await verifyWithBackend(jws: verification.jwsRepresentation)
-        await transaction.finish()
-    }
-
-    private func verifyWithBackend(jws: String) async {
-        guard let authHeader = AuthManager.shared.authorizationHeader else {
-            errorMessage = SubscriptionError.notSignedIn.localizedDescription
+        guard transaction.productID == Self.monthlyProductID else {
+            await transaction.finish()
             return
         }
-        do {
-            var request = URLRequest(url: URL(string: AppConfig.baseURL + "/subscription/verify")!)
-            request.httpMethod = "POST"
-            request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-            request.setValue(authHeader, forHTTPHeaderField: "Authorization")
-            request.httpBody = try JSONSerialization.data(withJSONObject: ["signed_transaction": jws])
-            request.timeoutInterval = 30
-
-            let (data, response) = try await URLSession.shared.data(for: request)
-            guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
-                throw SubscriptionError.backendRejected((response as? HTTPURLResponse)?.statusCode ?? -1)
-            }
-            guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
-                  let status = json["status"] as? String else {
-                throw SubscriptionError.noEntitlement
-            }
-            isSubscribed = (status == "active")
+        let active = transaction.revocationDate == nil
+            && (transaction.expirationDate.map { $0 > Date() } ?? true)
+        if active {
+            isSubscribed = true
             errorMessage = nil
-        } catch {
-            errorMessage = error.localizedDescription
+        } else if transaction.revocationDate != nil {
+            isSubscribed = false
         }
+        await transaction.finish()
     }
 }

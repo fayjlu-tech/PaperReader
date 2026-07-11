@@ -9,8 +9,9 @@ settings:
     SDKROOT: iphoneos
     DEVELOPMENT_TEAM: 3TT2U862VL
     SWIFT_VERSION: "5.0"
-    TARGETED_DEVICE_FAMILY: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
     INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"
+    DEVELOPMENT_LANGUAGE: zh-Hans
 
 targets:
   PaperReader:
@@ -18,30 +19,60 @@ targets:
     platform: iOS
     sources:
       - path: PaperReader
+    dependencies:
+      # llama.cpp b9922 official release xcframework (a DYNAMIC framework —
+      # must be embedded+signed or the app crashes at launch with dyld
+      # "Library not loaded"; includes libmtmd for Qwen3-VL vision input).
+      - framework: Frameworks/llama.xcframework
+        embed: true
+        codeSign: true
+      - sdk: Metal.framework
+      - sdk: MetalKit.framework
+      - sdk: Accelerate.framework
     info:
       path: PaperReader/Info.plist
       properties:
-        CFBundleDisplayName: 论文速读
+        CFBundleDisplayName: 爱读文献
+        CFBundleLocalizations: [zh-Hans, en]
         UILaunchScreen: {}
         NSAppTransportSecurity:
           NSAllowsLocalNetworking: true
         LSSupportsOpeningDocumentsInPlace: true
         UISupportsDocumentBrowser: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
     entitlements:
       path: PaperReader/PaperReader.entitlements
-      properties:
-        com.apple.developer.applesignin:
-          - Default
+      properties: {}
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.heo.PaperReader
         CURRENT_PROJECT_VERSION: "1"
         MARKETING_VERSION: "1.0.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  PaperReaderTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PaperReaderTests
+    info:
+      path: PaperReaderTests/Info.plist
+    dependencies:
+      - target: PaperReader
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.heo.PaperReaderTests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PaperReader.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PaperReader"
+        BUNDLE_LOADER: "$(TEST_HOST)"
 
 schemes:
   PaperReader:
     build:
       targets:
         PaperReader: all
+    test:
+      targets:
+        - PaperReaderTests
     archive:
       config: Release

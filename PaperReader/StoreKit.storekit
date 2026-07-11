@@ -1,0 +1,58 @@
+{
+  "identifier" : "PaperReader",
+  "nonRenewableSubscriptions" : [],
+  "products" : [
+    {
+      "displayName" : "6元AI加油包",
+      "familyShareable" : false,
+      "displayPrice" : "6.00",
+      "internalID" : "com.heo.PaperReader.monthly",
+      "localizations" : [
+        {
+          "description" : "每月约200次AI功能调用（摘要/翻译/问答）",
+          "languageCode" : "zh-Hans"
+        }
+      ],
+      "productID" : "com.heo.PaperReader.monthly",
+      "referenceName" : "Monthly Subscription",
+      "subscriptionGroupID" : "group.com.heo.PaperReader",
+      "subscriptionPeriod" : {
+        "numberOfUnits" : 1,
+        "unit" : "month"
+      },
+      "type" : "recurring"
+    }
+  ],
+  "settings" : {
+    "bypassBackgroundRequests" : true,
+    "cacheLifetime" : "4 hours",
+    "defaultProductID" : "com.heo.PaperReader.monthly",
+    "failTransactionsEnabled" : false,
+    "priceIncreasePercentage" : 0,
+    "storefront" : "CHN",
+    "timeRate" : "1x"
+  ],
+  "subscriptionGroups" : [
+    {
+      "id" : "group.com.heo.PaperReader",
+      "localizations" : [],
+      "name" : "AI Subscription",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "6.00",
+          "earnPointsDuration" : 0,
+          "id" : "com.heo.PaperReader.monthly",
+          "internalID" : "com.heo.PaperReader.monthly",
+          "offerDetails" : [],
+          "recursive" : true
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}

@@ -22,8 +22,7 @@
 
 ### 2. 隐私政策 URL (Privacy Policy URL)
 
-需要提供隐私政策页面 URL，例如：
-`https://yoursite.com/privacy.html`
+`https://fayjlu-tech.github.io/PaperReader/`（GitHub Pages 自动部署自 `privacy-policy/` 目录，需要在仓库 Settings → Pages 中启用一次，Source 选 GitHub Actions）
 
 ---
 
@@ -46,7 +45,7 @@
 • 流畅翻页，保留原始排版
 • 可调节字体大小，保护视力
 
-🤖 AI 智能助手
+🤖 AI 智能助手（设备端本地运行，次数不限）
 • 整页摘要：快速把握论文核心内容
 • 精准翻译：中英文互译，保留专业术语
 • 智能问答：针对论文内容提问，获得即时解答
@@ -58,13 +57,12 @@
 • 摘录管理：整理和回顾您的读书笔记
 
 🔒 隐私安全
-• 本地 AI 处理：所有 AI 分析在本地完成，数据不上传
-• 支持自定义 API：使用您自己的 API Key，完全掌控数据
+• 本地 AI 处理：AI 模型运行在您的设备上，论文内容、截图全程不上传
+• 支持自定义 API：也可使用您自己的 API Key 接入云端模型，完全掌控数据
 
 💡 订阅说明
-• 7 天免费试用
-• 月度订阅：¥38/月
-• 年度订阅：¥298/年（节省约 35%）
+• 重排版阅读功能永久免费
+• AI 会员 ¥6/月，解锁本地 AI 摘要/翻译/问答/图表解读，次数不限
 
 支持 iOS 17.0 及以上系统
 ```
@@ -86,7 +84,7 @@ Key Features:
 • Smooth page turning, preserves original layout
 • Adjustable font size, protects your vision
 
-🤖 AI Smart Assistant
+🤖 AI Smart Assistant (runs on-device, unlimited use)
 • Page Summary: Quickly grasp the core content
 • Precise Translation: Chinese-English translation, preserves technical terms
 • Smart Q&A: Ask questions about the paper content, get instant answers
@@ -98,13 +96,12 @@ Key Features:
 • Excerpt Management: Organize and review your reading notes
 
 🔒 Privacy & Security
-• Local AI Processing: All AI analysis done locally, no data uploaded
-• BYOK Support: Use your own API Key, full data control
+• Local AI Processing: The AI model runs on your device — paper content and screenshots never leave it
+• BYOK Support: Optionally connect your own API Key to a cloud model instead, full data control
 
 💡 Subscription
-• 7-day free trial
-• Monthly: $5.99/month
-• Yearly: $49.99/year (save ~35%)
+• Reflow reading is always free
+• AI Membership: unlocks unlimited local AI summary/translation/Q&A/chart interpretation
 
 Supports iOS 17.0 and above
 ```
@@ -154,12 +151,12 @@ paper,academic,PDF,reader,research,AI,translation,summary,study,notes,highlight
 
 ### 中文
 ```
-🆓 7天免费试用 | 本地AI保护隐私 | 支持自定义API Key
+📖 重排版阅读永久免费 | 🔒 本地AI保护隐私 | 🔑 支持自定义API Key
 ```
 
 ### English
 ```
-🆓 7-day free trial | Local AI protects privacy | BYOK support
+📖 Reflow reading always free | 🔒 Local AI protects privacy | 🔑 BYOK support
 ```
 
 ---
@@ -254,17 +251,13 @@ paper,academic,PDF,reader,research,AI,translation,summary,study,notes,highlight
 
 ### 支持 URL（必填）
 ```
-https://yoursite.com/support
+https://fayjlu-tech.github.io/PaperReader/
 ```
-
-### 营销 URL（可选）
-```
-https://yoursite.com
-```
+（暂无独立支持页面，先复用隐私政策页；页脚已留联系邮箱 fayjlu@gmail.com）
 
 ### 隐私政策 URL（必填）
 ```
-https://yoursite.com/privacy.html
+https://fayjlu-tech.github.io/PaperReader/
 ```
 
 ---

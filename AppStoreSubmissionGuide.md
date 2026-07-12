@@ -4,7 +4,7 @@
 
 | 字段 | 中文 | English |
 |------|------|---------|
-| App 名称 | 爱读文献 | PaperReader |
+| App 名称 | 爱读文献 | PaperReader AI（"PaperReader" 已被占用） |
 | Bundle ID | com.heo.PaperReader | com.heo.PaperReader |
 | 版本号 | 1.0.0 | 1.0.0 |
 | Team ID | 3TT2U862VL | 3TT2U862VL |
